@@ -1,0 +1,643 @@
+﻿sheet,cell,assumption,value,unit,source_id,observation_date,verification_status,notes
+Genel,B5,USD alış referansı,50.7677,TRY/USD,FI07 FI08 FI09,2026-12-02,İkincil çapraz doğrulama,TCMB gösterge döviz alış; gerçek kart farkı ayrı girdi.
+Genel,B6,EUR alış referansı,55.1439,TRY/EUR,FI07 FI08 FI09,2026-12-02,İkincil çapraz doğrulama,TCMB gösterge döviz alış.
+Genel,B8,Aylık muhasebe ve idare,3200,TRY/ay,Model,2026-12-02,Varsayım,"Teklif alınmalı. SGK/Bağ-Kur, bordro ve ek belge masraflarını kendi statüne göre ekle."
+Genel,B9,Aylık araç ve diğer sabit,800,TRY/ay,Model,2026-12-02,Varsayım,Reklam ve platform aboneliği hariç.
+Genel,B10,Bir defalık numune ve çekim,6000,TRY,Model,2026-12-02,Varsayım,"Numune, test gönderileri ve ürün içeriği."
+Genel,B11,Bir defalık kuruluş / hazırlık,5000,TRY,Model,2026-12-02,Varsayım,"Mali müşavir/şirket statüsü, KEP vb. teklif alınmalı."
+Genel,B12,Asgari nakit tamponu,5000,TRY,Model,2026-12-02,Varsayım,Beklenmeyen gecikme ve yeniden üretim tamponu.
+Genel,B13,Açılış nakdi,40000,TRY,Model,2026-12-02,Varsayım,Değiştirilebilir örnek banka açılış bakiyesi.
+Genel,B14,Pozitif kazanç karşılığı,0.25,oran,Model,2026-12-02,Varsayım,Nakit planında ayrılan ihtiyat payı. K.PIK'in vergi oranı veya borcu değildir.
+Genel,B15,Hedef katkı marjı,0.2,oran,Model,2026-12-02,Yönetim eşiği,İade sonrası KDV hariç satışa göre. Hedef teklif kargo sınırında gösterilir.
+Genel,B16,Düşük aylık sipariş,12,adet,Model,2026-12-02,Varsayım,Kapasite veya talep ölçümü değildir.
+Genel,B17,Beklenen aylık sipariş,40,adet,Model,2026-12-02,Varsayım,Ölçülmüş satış tahmini değildir.
+Genel,B18,Yüksek aylık sipariş,100,adet,Model,2026-12-02,Varsayım,Talep tahmini değildir.
+Ücretler,C5,ET-US Kom. alt,0.065,oran,FI01 FI02 FI03 FI31,2026-12-02,Resmî belge / uygulanmaz,"Etsy TR bankası; ücret vergisi %20 stres varsayımı, gerçek fatura ile değiştir. Offsite varsayılan pay 0."
+Ücretler,D5,ET-US Kom. orta,0.065,oran,FI01 FI02 FI03 FI31,2026-12-02,Resmî belge / uygulanmaz,"Etsy TR bankası; ücret vergisi %20 stres varsayımı, gerçek fatura ile değiştir. Offsite varsayılan pay 0."
+Ücretler,E5,ET-US Kom. üst,0.065,oran,FI01 FI02 FI03 FI31,2026-12-02,Resmî belge / uygulanmaz,"Etsy TR bankası; ücret vergisi %20 stres varsayımı, gerçek fatura ile değiştir. Offsite varsayılan pay 0."
+Ücretler,F5,ET-US Eşik 1,0,USD,FI01 FI02 FI03 FI31,2026-12-02,Resmî belge / uygulanmaz,"Etsy TR bankası; ücret vergisi %20 stres varsayımı, gerçek fatura ile değiştir. Offsite varsayılan pay 0."
+Ücretler,G5,ET-US Eşik 2,0,USD,FI01 FI02 FI03 FI31,2026-12-02,Resmî belge / uygulanmaz,"Etsy TR bankası; ücret vergisi %20 stres varsayımı, gerçek fatura ile değiştir. Offsite varsayılan pay 0."
+Ücretler,H5,ET-US Çanta kom.,0.065,oran,FI01 FI02 FI03 FI31,2026-12-02,Resmî belge / uygulanmaz,"Etsy TR bankası; ücret vergisi %20 stres varsayımı, gerçek fatura ile değiştir. Offsite varsayılan pay 0."
+Ücretler,I5,ET-US Min kom.,0,USD,FI01 FI02 FI03 FI31,2026-12-02,Resmî belge / uygulanmaz,"Etsy TR bankası; ücret vergisi %20 stres varsayımı, gerçek fatura ile değiştir. Offsite varsayılan pay 0."
+Ücretler,J5,ET-US Ödeme %,0.065,oran,FI01 FI02 FI03 FI31,2026-12-02,Resmî belge / uygulanmaz,"Etsy TR bankası; ücret vergisi %20 stres varsayımı, gerçek fatura ile değiştir. Offsite varsayılan pay 0."
+Ücretler,K5,ET-US Ödeme sabit TRY,14,TRY,FI01 FI02 FI03 FI31,2026-12-02,Resmî belge / uygulanmaz,"Etsy TR bankası; ücret vergisi %20 stres varsayımı, gerçek fatura ile değiştir. Offsite varsayılan pay 0."
+Ücretler,L5,ET-US İlan USD,0.2,USD,FI01 FI02 FI03 FI31,2026-12-02,Resmî belge / uygulanmaz,"Etsy TR bankası; ücret vergisi %20 stres varsayımı, gerçek fatura ile değiştir. Offsite varsayılan pay 0."
+Ücretler,M5,ET-US Sipariş sabit,0,USD,FI01 FI02 FI03 FI31,2026-12-02,Resmî belge / uygulanmaz,"Etsy TR bankası; ücret vergisi %20 stres varsayımı, gerçek fatura ile değiştir. Offsite varsayılan pay 0."
+Ücretler,N5,ET-US Aylık sabit,0,USD,FI01 FI02 FI03 FI31,2026-12-02,Resmî belge / uygulanmaz,"Etsy TR bankası; ücret vergisi %20 stres varsayımı, gerçek fatura ile değiştir. Offsite varsayılan pay 0."
+Ücretler,O5,ET-US Döviz %,0.025,oran,FI01 FI02 FI03 FI31,2026-12-02,Resmî belge / uygulanmaz,"Etsy TR bankası; ücret vergisi %20 stres varsayımı, gerçek fatura ile değiştir. Offsite varsayılan pay 0."
+Ücretler,P5,ET-US Düzenleme %,0.0167,oran,FI01 FI02 FI03 FI31,2026-12-02,Resmî belge / uygulanmaz,"Etsy TR bankası; ücret vergisi %20 stres varsayımı, gerçek fatura ile değiştir. Offsite varsayılan pay 0."
+Ücretler,Q5,ET-US Offsite oranı,0.15,oran,FI01 FI02 FI03 FI31,2026-12-02,Resmî belge / uygulanmaz,"Etsy TR bankası; ücret vergisi %20 stres varsayımı, gerçek fatura ile değiştir. Offsite varsayılan pay 0."
+Ücretler,R5,ET-US Fee KDV/vergi,0.2,oran,FI01 FI02 FI03 FI31,2026-12-02,Varsayım veya uygulanmaz,"Etsy TR bankası; ücret vergisi %20 stres varsayımı, gerçek fatura ile değiştir. Offsite varsayılan pay 0."
+Ücretler,S5,ET-US Fee vergi indirimi,0,oran,FI01 FI02 FI03 FI31,2026-12-02,Varsayım veya uygulanmaz,"Etsy TR bankası; ücret vergisi %20 stres varsayımı, gerçek fatura ile değiştir. Offsite varsayılan pay 0."
+Ücretler,T5,ET-US Tevkifat %,0,oran,FI01 FI02 FI03 FI31,2026-12-02,Resmî belge / uygulanmaz,"Etsy TR bankası; ücret vergisi %20 stres varsayımı, gerçek fatura ile değiştir. Offsite varsayılan pay 0."
+Ücretler,C6,ET-DE Kom. alt,0.065,oran,FI01 FI02 FI03 FI31,2026-12-02,Resmî belge / uygulanmaz,"Etsy TR bankası. Almanya KDV'nin aracı tarafından düşüldüğü akış varsayımı, teyit gerekir."
+Ücretler,D6,ET-DE Kom. orta,0.065,oran,FI01 FI02 FI03 FI31,2026-12-02,Resmî belge / uygulanmaz,"Etsy TR bankası. Almanya KDV'nin aracı tarafından düşüldüğü akış varsayımı, teyit gerekir."
+Ücretler,E6,ET-DE Kom. üst,0.065,oran,FI01 FI02 FI03 FI31,2026-12-02,Resmî belge / uygulanmaz,"Etsy TR bankası. Almanya KDV'nin aracı tarafından düşüldüğü akış varsayımı, teyit gerekir."
+Ücretler,F6,ET-DE Eşik 1,0,EUR,FI01 FI02 FI03 FI31,2026-12-02,Resmî belge / uygulanmaz,"Etsy TR bankası. Almanya KDV'nin aracı tarafından düşüldüğü akış varsayımı, teyit gerekir."
+Ücretler,G6,ET-DE Eşik 2,0,EUR,FI01 FI02 FI03 FI31,2026-12-02,Resmî belge / uygulanmaz,"Etsy TR bankası. Almanya KDV'nin aracı tarafından düşüldüğü akış varsayımı, teyit gerekir."
+Ücretler,H6,ET-DE Çanta kom.,0.065,oran,FI01 FI02 FI03 FI31,2026-12-02,Resmî belge / uygulanmaz,"Etsy TR bankası. Almanya KDV'nin aracı tarafından düşüldüğü akış varsayımı, teyit gerekir."
+Ücretler,I6,ET-DE Min kom.,0,EUR,FI01 FI02 FI03 FI31,2026-12-02,Resmî belge / uygulanmaz,"Etsy TR bankası. Almanya KDV'nin aracı tarafından düşüldüğü akış varsayımı, teyit gerekir."
+Ücretler,J6,ET-DE Ödeme %,0.065,oran,FI01 FI02 FI03 FI31,2026-12-02,Resmî belge / uygulanmaz,"Etsy TR bankası. Almanya KDV'nin aracı tarafından düşüldüğü akış varsayımı, teyit gerekir."
+Ücretler,K6,ET-DE Ödeme sabit TRY,14,TRY,FI01 FI02 FI03 FI31,2026-12-02,Resmî belge / uygulanmaz,"Etsy TR bankası. Almanya KDV'nin aracı tarafından düşüldüğü akış varsayımı, teyit gerekir."
+Ücretler,L6,ET-DE İlan USD,0.2,USD,FI01 FI02 FI03 FI31,2026-12-02,Resmî belge / uygulanmaz,"Etsy TR bankası. Almanya KDV'nin aracı tarafından düşüldüğü akış varsayımı, teyit gerekir."
+Ücretler,M6,ET-DE Sipariş sabit,0,EUR,FI01 FI02 FI03 FI31,2026-12-02,Resmî belge / uygulanmaz,"Etsy TR bankası. Almanya KDV'nin aracı tarafından düşüldüğü akış varsayımı, teyit gerekir."
+Ücretler,N6,ET-DE Aylık sabit,0,EUR,FI01 FI02 FI03 FI31,2026-12-02,Resmî belge / uygulanmaz,"Etsy TR bankası. Almanya KDV'nin aracı tarafından düşüldüğü akış varsayımı, teyit gerekir."
+Ücretler,O6,ET-DE Döviz %,0.025,oran,FI01 FI02 FI03 FI31,2026-12-02,Resmî belge / uygulanmaz,"Etsy TR bankası. Almanya KDV'nin aracı tarafından düşüldüğü akış varsayımı, teyit gerekir."
+Ücretler,P6,ET-DE Düzenleme %,0.0167,oran,FI01 FI02 FI03 FI31,2026-12-02,Resmî belge / uygulanmaz,"Etsy TR bankası. Almanya KDV'nin aracı tarafından düşüldüğü akış varsayımı, teyit gerekir."
+Ücretler,Q6,ET-DE Offsite oranı,0.15,oran,FI01 FI02 FI03 FI31,2026-12-02,Resmî belge / uygulanmaz,"Etsy TR bankası. Almanya KDV'nin aracı tarafından düşüldüğü akış varsayımı, teyit gerekir."
+Ücretler,R6,ET-DE Fee KDV/vergi,0.2,oran,FI01 FI02 FI03 FI31,2026-12-02,Varsayım veya uygulanmaz,"Etsy TR bankası. Almanya KDV'nin aracı tarafından düşüldüğü akış varsayımı, teyit gerekir."
+Ücretler,S6,ET-DE Fee vergi indirimi,0,oran,FI01 FI02 FI03 FI31,2026-12-02,Varsayım veya uygulanmaz,"Etsy TR bankası. Almanya KDV'nin aracı tarafından düşüldüğü akış varsayımı, teyit gerekir."
+Ücretler,T6,ET-DE Tevkifat %,0,oran,FI01 FI02 FI03 FI31,2026-12-02,Resmî belge / uygulanmaz,"Etsy TR bankası. Almanya KDV'nin aracı tarafından düşüldüğü akış varsayımı, teyit gerekir."
+Ücretler,C7,AM-US Kom. alt,0.05,oran,FI04 FI26,2026-12-02,Resmî belge / uygulanmaz,"MFN Individual. Pro seçilirse sipariş sabitini sıfır, aylığı 39,99 yaz. ACCS %1,5 koşullu."
+Ücretler,D7,AM-US Kom. orta,0.1,oran,FI04 FI26,2026-12-02,Resmî belge / uygulanmaz,"MFN Individual. Pro seçilirse sipariş sabitini sıfır, aylığı 39,99 yaz. ACCS %1,5 koşullu."
+Ücretler,E7,AM-US Kom. üst,0.17,oran,FI04 FI26,2026-12-02,Resmî belge / uygulanmaz,"MFN Individual. Pro seçilirse sipariş sabitini sıfır, aylığı 39,99 yaz. ACCS %1,5 koşullu."
+Ücretler,F7,AM-US Eşik 1,15,USD,FI04 FI26,2026-12-02,Resmî belge / uygulanmaz,"MFN Individual. Pro seçilirse sipariş sabitini sıfır, aylığı 39,99 yaz. ACCS %1,5 koşullu."
+Ücretler,G7,AM-US Eşik 2,20,USD,FI04 FI26,2026-12-02,Resmî belge / uygulanmaz,"MFN Individual. Pro seçilirse sipariş sabitini sıfır, aylığı 39,99 yaz. ACCS %1,5 koşullu."
+Ücretler,H7,AM-US Çanta kom.,0.15,oran,FI04 FI26,2026-12-02,Resmî belge / uygulanmaz,"MFN Individual. Pro seçilirse sipariş sabitini sıfır, aylığı 39,99 yaz. ACCS %1,5 koşullu."
+Ücretler,I7,AM-US Min kom.,0.3,USD,FI04 FI26,2026-12-02,Resmî belge / uygulanmaz,"MFN Individual. Pro seçilirse sipariş sabitini sıfır, aylığı 39,99 yaz. ACCS %1,5 koşullu."
+Ücretler,J7,AM-US Ödeme %,0,oran,FI04 FI26,2026-12-02,Resmî belge / uygulanmaz,"MFN Individual. Pro seçilirse sipariş sabitini sıfır, aylığı 39,99 yaz. ACCS %1,5 koşullu."
+Ücretler,K7,AM-US Ödeme sabit TRY,0,TRY,FI04 FI26,2026-12-02,Resmî belge / uygulanmaz,"MFN Individual. Pro seçilirse sipariş sabitini sıfır, aylığı 39,99 yaz. ACCS %1,5 koşullu."
+Ücretler,L7,AM-US İlan USD,0,USD,FI04 FI26,2026-12-02,Resmî belge / uygulanmaz,"MFN Individual. Pro seçilirse sipariş sabitini sıfır, aylığı 39,99 yaz. ACCS %1,5 koşullu."
+Ücretler,M7,AM-US Sipariş sabit,0.99,USD,FI04 FI26,2026-12-02,Tarife / plan seçimi,"MFN Individual. Pro seçilirse sipariş sabitini sıfır, aylığı 39,99 yaz. ACCS %1,5 koşullu."
+Ücretler,N7,AM-US Aylık sabit,0,USD,FI04 FI26,2026-12-02,Tarife / plan seçimi,"MFN Individual. Pro seçilirse sipariş sabitini sıfır, aylığı 39,99 yaz. ACCS %1,5 koşullu."
+Ücretler,O7,AM-US Döviz %,0.015,oran,FI04 FI26,2026-12-02,Varsayım veya uygulanmaz,"MFN Individual. Pro seçilirse sipariş sabitini sıfır, aylığı 39,99 yaz. ACCS %1,5 koşullu."
+Ücretler,P7,AM-US Düzenleme %,0,oran,FI04 FI26,2026-12-02,Resmî belge / uygulanmaz,"MFN Individual. Pro seçilirse sipariş sabitini sıfır, aylığı 39,99 yaz. ACCS %1,5 koşullu."
+Ücretler,Q7,AM-US Offsite oranı,0,oran,FI04 FI26,2026-12-02,Resmî belge / uygulanmaz,"MFN Individual. Pro seçilirse sipariş sabitini sıfır, aylığı 39,99 yaz. ACCS %1,5 koşullu."
+Ücretler,R7,AM-US Fee KDV/vergi,0,oran,FI04 FI26,2026-12-02,Varsayım veya uygulanmaz,"MFN Individual. Pro seçilirse sipariş sabitini sıfır, aylığı 39,99 yaz. ACCS %1,5 koşullu."
+Ücretler,S7,AM-US Fee vergi indirimi,0,oran,FI04 FI26,2026-12-02,Varsayım veya uygulanmaz,"MFN Individual. Pro seçilirse sipariş sabitini sıfır, aylığı 39,99 yaz. ACCS %1,5 koşullu."
+Ücretler,T7,AM-US Tevkifat %,0,oran,FI04 FI26,2026-12-02,Resmî belge / uygulanmaz,"MFN Individual. Pro seçilirse sipariş sabitini sıfır, aylığı 39,99 yaz. ACCS %1,5 koşullu."
+Ücretler,C8,AM-DE Kom. alt,0.05,oran,FI06 FI26,2026-12-02,Resmî belge / uygulanmaz,"Prime olmayan MFN Individual. Pro seçilirse adet sabiti sıfır, aylık 39 EUR + uygun KDV. Program uygunluğunu teyit et."
+Ücretler,D8,AM-DE Kom. orta,0.1,oran,FI06 FI26,2026-12-02,Resmî belge / uygulanmaz,"Prime olmayan MFN Individual. Pro seçilirse adet sabiti sıfır, aylık 39 EUR + uygun KDV. Program uygunluğunu teyit et."
+Ücretler,E8,AM-DE Kom. üst,0.15,oran,FI06 FI26,2026-12-02,Resmî belge / uygulanmaz,"Prime olmayan MFN Individual. Pro seçilirse adet sabiti sıfır, aylık 39 EUR + uygun KDV. Program uygunluğunu teyit et."
+Ücretler,F8,AM-DE Eşik 1,15,EUR,FI06 FI26,2026-12-02,Resmî belge / uygulanmaz,"Prime olmayan MFN Individual. Pro seçilirse adet sabiti sıfır, aylık 39 EUR + uygun KDV. Program uygunluğunu teyit et."
+Ücretler,G8,AM-DE Eşik 2,20,EUR,FI06 FI26,2026-12-02,Resmî belge / uygulanmaz,"Prime olmayan MFN Individual. Pro seçilirse adet sabiti sıfır, aylık 39 EUR + uygun KDV. Program uygunluğunu teyit et."
+Ücretler,H8,AM-DE Çanta kom.,0.15,oran,FI06 FI26,2026-12-02,Resmî belge / uygulanmaz,"Prime olmayan MFN Individual. Pro seçilirse adet sabiti sıfır, aylık 39 EUR + uygun KDV. Program uygunluğunu teyit et."
+Ücretler,I8,AM-DE Min kom.,0.3,EUR,FI06 FI26,2026-12-02,Resmî belge / uygulanmaz,"Prime olmayan MFN Individual. Pro seçilirse adet sabiti sıfır, aylık 39 EUR + uygun KDV. Program uygunluğunu teyit et."
+Ücretler,J8,AM-DE Ödeme %,0,oran,FI06 FI26,2026-12-02,Resmî belge / uygulanmaz,"Prime olmayan MFN Individual. Pro seçilirse adet sabiti sıfır, aylık 39 EUR + uygun KDV. Program uygunluğunu teyit et."
+Ücretler,K8,AM-DE Ödeme sabit TRY,0,TRY,FI06 FI26,2026-12-02,Resmî belge / uygulanmaz,"Prime olmayan MFN Individual. Pro seçilirse adet sabiti sıfır, aylık 39 EUR + uygun KDV. Program uygunluğunu teyit et."
+Ücretler,L8,AM-DE İlan USD,0,USD,FI06 FI26,2026-12-02,Resmî belge / uygulanmaz,"Prime olmayan MFN Individual. Pro seçilirse adet sabiti sıfır, aylık 39 EUR + uygun KDV. Program uygunluğunu teyit et."
+Ücretler,M8,AM-DE Sipariş sabit,0.99,EUR,FI06 FI26,2026-12-02,Tarife / plan seçimi,"Prime olmayan MFN Individual. Pro seçilirse adet sabiti sıfır, aylık 39 EUR + uygun KDV. Program uygunluğunu teyit et."
+Ücretler,N8,AM-DE Aylık sabit,0,EUR,FI06 FI26,2026-12-02,Tarife / plan seçimi,"Prime olmayan MFN Individual. Pro seçilirse adet sabiti sıfır, aylık 39 EUR + uygun KDV. Program uygunluğunu teyit et."
+Ücretler,O8,AM-DE Döviz %,0.015,oran,FI06 FI26,2026-12-02,Varsayım veya uygulanmaz,"Prime olmayan MFN Individual. Pro seçilirse adet sabiti sıfır, aylık 39 EUR + uygun KDV. Program uygunluğunu teyit et."
+Ücretler,P8,AM-DE Düzenleme %,0,oran,FI06 FI26,2026-12-02,Resmî belge / uygulanmaz,"Prime olmayan MFN Individual. Pro seçilirse adet sabiti sıfır, aylık 39 EUR + uygun KDV. Program uygunluğunu teyit et."
+Ücretler,Q8,AM-DE Offsite oranı,0,oran,FI06 FI26,2026-12-02,Resmî belge / uygulanmaz,"Prime olmayan MFN Individual. Pro seçilirse adet sabiti sıfır, aylık 39 EUR + uygun KDV. Program uygunluğunu teyit et."
+Ücretler,R8,AM-DE Fee KDV/vergi,0,oran,FI06 FI26,2026-12-02,Varsayım veya uygulanmaz,"Prime olmayan MFN Individual. Pro seçilirse adet sabiti sıfır, aylık 39 EUR + uygun KDV. Program uygunluğunu teyit et."
+Ücretler,S8,AM-DE Fee vergi indirimi,0,oran,FI06 FI26,2026-12-02,Varsayım veya uygulanmaz,"Prime olmayan MFN Individual. Pro seçilirse adet sabiti sıfır, aylık 39 EUR + uygun KDV. Program uygunluğunu teyit et."
+Ücretler,T8,AM-DE Tevkifat %,0,oran,FI06 FI26,2026-12-02,Resmî belge / uygulanmaz,"Prime olmayan MFN Individual. Pro seçilirse adet sabiti sıfır, aylık 39 EUR + uygun KDV. Program uygunluğunu teyit et."
+Ücretler,C9,AM-TR Kom. alt,0.155,oran,FI05 FI16 FI17 FI18,2026-12-02,Resmî belge / uygulanmaz,Kampanya ve üyelik muafiyeti dikkate alınmadı. Girdi KDV indirimi örnek varsayım.
+Ücretler,D9,AM-TR Kom. orta,0.155,oran,FI05 FI16 FI17 FI18,2026-12-02,Resmî belge / uygulanmaz,Kampanya ve üyelik muafiyeti dikkate alınmadı. Girdi KDV indirimi örnek varsayım.
+Ücretler,E9,AM-TR Kom. üst,0.155,oran,FI05 FI16 FI17 FI18,2026-12-02,Resmî belge / uygulanmaz,Kampanya ve üyelik muafiyeti dikkate alınmadı. Girdi KDV indirimi örnek varsayım.
+Ücretler,F9,AM-TR Eşik 1,0,TRY,FI05 FI16 FI17 FI18,2026-12-02,Resmî belge / uygulanmaz,Kampanya ve üyelik muafiyeti dikkate alınmadı. Girdi KDV indirimi örnek varsayım.
+Ücretler,G9,AM-TR Eşik 2,0,TRY,FI05 FI16 FI17 FI18,2026-12-02,Resmî belge / uygulanmaz,Kampanya ve üyelik muafiyeti dikkate alınmadı. Girdi KDV indirimi örnek varsayım.
+Ücretler,H9,AM-TR Çanta kom.,0.17,oran,FI05 FI16 FI17 FI18,2026-12-02,Resmî belge / uygulanmaz,Kampanya ve üyelik muafiyeti dikkate alınmadı. Girdi KDV indirimi örnek varsayım.
+Ücretler,I9,AM-TR Min kom.,0,TRY,FI05 FI16 FI17 FI18,2026-12-02,Resmî belge / uygulanmaz,Kampanya ve üyelik muafiyeti dikkate alınmadı. Girdi KDV indirimi örnek varsayım.
+Ücretler,J9,AM-TR Ödeme %,0,oran,FI05 FI16 FI17 FI18,2026-12-02,Resmî belge / uygulanmaz,Kampanya ve üyelik muafiyeti dikkate alınmadı. Girdi KDV indirimi örnek varsayım.
+Ücretler,K9,AM-TR Ödeme sabit TRY,0,TRY,FI05 FI16 FI17 FI18,2026-12-02,Resmî belge / uygulanmaz,Kampanya ve üyelik muafiyeti dikkate alınmadı. Girdi KDV indirimi örnek varsayım.
+Ücretler,L9,AM-TR İlan USD,0,USD,FI05 FI16 FI17 FI18,2026-12-02,Resmî belge / uygulanmaz,Kampanya ve üyelik muafiyeti dikkate alınmadı. Girdi KDV indirimi örnek varsayım.
+Ücretler,M9,AM-TR Sipariş sabit,0,TRY,FI05 FI16 FI17 FI18,2026-12-02,Resmî belge / uygulanmaz,Kampanya ve üyelik muafiyeti dikkate alınmadı. Girdi KDV indirimi örnek varsayım.
+Ücretler,N9,AM-TR Aylık sabit,99,TRY,FI05 FI16 FI17 FI18,2026-12-02,Resmî belge / uygulanmaz,Kampanya ve üyelik muafiyeti dikkate alınmadı. Girdi KDV indirimi örnek varsayım.
+Ücretler,O9,AM-TR Döviz %,0,oran,FI05 FI16 FI17 FI18,2026-12-02,Varsayım veya uygulanmaz,Kampanya ve üyelik muafiyeti dikkate alınmadı. Girdi KDV indirimi örnek varsayım.
+Ücretler,P9,AM-TR Düzenleme %,0,oran,FI05 FI16 FI17 FI18,2026-12-02,Resmî belge / uygulanmaz,Kampanya ve üyelik muafiyeti dikkate alınmadı. Girdi KDV indirimi örnek varsayım.
+Ücretler,Q9,AM-TR Offsite oranı,0,oran,FI05 FI16 FI17 FI18,2026-12-02,Resmî belge / uygulanmaz,Kampanya ve üyelik muafiyeti dikkate alınmadı. Girdi KDV indirimi örnek varsayım.
+Ücretler,R9,AM-TR Fee KDV/vergi,0.2,oran,FI05 FI16 FI17 FI18,2026-12-02,Varsayım veya uygulanmaz,Kampanya ve üyelik muafiyeti dikkate alınmadı. Girdi KDV indirimi örnek varsayım.
+Ücretler,S9,AM-TR Fee vergi indirimi,1,oran,FI05 FI16 FI17 FI18,2026-12-02,Varsayım veya uygulanmaz,Kampanya ve üyelik muafiyeti dikkate alınmadı. Girdi KDV indirimi örnek varsayım.
+Ücretler,T9,AM-TR Tevkifat %,0.01,oran,FI05 FI16 FI17 FI18,2026-12-02,Resmî belge / uygulanmaz,Kampanya ve üyelik muafiyeti dikkate alınmadı. Girdi KDV indirimi örnek varsayım.
+Ücretler,C10,TY-TR Kom. alt,0.2,oran,FI16 FI17 FI18 FI29,2026-12-02,Varsayım veya uygulanmaz,"%20 komisyon ve 12 TRY/sipariş hizmet tamamen varsayım, Trendyol ücret tablosu değildir."
+Ücretler,D10,TY-TR Kom. orta,0.2,oran,FI16 FI17 FI18 FI29,2026-12-02,Varsayım veya uygulanmaz,"%20 komisyon ve 12 TRY/sipariş hizmet tamamen varsayım, Trendyol ücret tablosu değildir."
+Ücretler,E10,TY-TR Kom. üst,0.2,oran,FI16 FI17 FI18 FI29,2026-12-02,Varsayım veya uygulanmaz,"%20 komisyon ve 12 TRY/sipariş hizmet tamamen varsayım, Trendyol ücret tablosu değildir."
+Ücretler,F10,TY-TR Eşik 1,0,TRY,FI16 FI17 FI18 FI29,2026-12-02,Varsayım veya uygulanmaz,"%20 komisyon ve 12 TRY/sipariş hizmet tamamen varsayım, Trendyol ücret tablosu değildir."
+Ücretler,G10,TY-TR Eşik 2,0,TRY,FI16 FI17 FI18 FI29,2026-12-02,Varsayım veya uygulanmaz,"%20 komisyon ve 12 TRY/sipariş hizmet tamamen varsayım, Trendyol ücret tablosu değildir."
+Ücretler,H10,TY-TR Çanta kom.,0.2,oran,FI16 FI17 FI18 FI29,2026-12-02,Varsayım veya uygulanmaz,"%20 komisyon ve 12 TRY/sipariş hizmet tamamen varsayım, Trendyol ücret tablosu değildir."
+Ücretler,I10,TY-TR Min kom.,0,TRY,FI16 FI17 FI18 FI29,2026-12-02,Varsayım veya uygulanmaz,"%20 komisyon ve 12 TRY/sipariş hizmet tamamen varsayım, Trendyol ücret tablosu değildir."
+Ücretler,J10,TY-TR Ödeme %,0,oran,FI16 FI17 FI18 FI29,2026-12-02,Varsayım veya uygulanmaz,"%20 komisyon ve 12 TRY/sipariş hizmet tamamen varsayım, Trendyol ücret tablosu değildir."
+Ücretler,K10,TY-TR Ödeme sabit TRY,0,TRY,FI16 FI17 FI18 FI29,2026-12-02,Varsayım veya uygulanmaz,"%20 komisyon ve 12 TRY/sipariş hizmet tamamen varsayım, Trendyol ücret tablosu değildir."
+Ücretler,L10,TY-TR İlan USD,0,USD,FI16 FI17 FI18 FI29,2026-12-02,Varsayım veya uygulanmaz,"%20 komisyon ve 12 TRY/sipariş hizmet tamamen varsayım, Trendyol ücret tablosu değildir."
+Ücretler,M10,TY-TR Sipariş sabit,12,TRY,FI16 FI17 FI18 FI29,2026-12-02,Varsayım veya uygulanmaz,"%20 komisyon ve 12 TRY/sipariş hizmet tamamen varsayım, Trendyol ücret tablosu değildir."
+Ücretler,N10,TY-TR Aylık sabit,0,TRY,FI16 FI17 FI18 FI29,2026-12-02,Varsayım veya uygulanmaz,"%20 komisyon ve 12 TRY/sipariş hizmet tamamen varsayım, Trendyol ücret tablosu değildir."
+Ücretler,O10,TY-TR Döviz %,0,oran,FI16 FI17 FI18 FI29,2026-12-02,Varsayım veya uygulanmaz,"%20 komisyon ve 12 TRY/sipariş hizmet tamamen varsayım, Trendyol ücret tablosu değildir."
+Ücretler,P10,TY-TR Düzenleme %,0,oran,FI16 FI17 FI18 FI29,2026-12-02,Varsayım veya uygulanmaz,"%20 komisyon ve 12 TRY/sipariş hizmet tamamen varsayım, Trendyol ücret tablosu değildir."
+Ücretler,Q10,TY-TR Offsite oranı,0,oran,FI16 FI17 FI18 FI29,2026-12-02,Varsayım veya uygulanmaz,"%20 komisyon ve 12 TRY/sipariş hizmet tamamen varsayım, Trendyol ücret tablosu değildir."
+Ücretler,R10,TY-TR Fee KDV/vergi,0.2,oran,FI16 FI17 FI18 FI29,2026-12-02,Varsayım veya uygulanmaz,"%20 komisyon ve 12 TRY/sipariş hizmet tamamen varsayım, Trendyol ücret tablosu değildir."
+Ücretler,S10,TY-TR Fee vergi indirimi,1,oran,FI16 FI17 FI18 FI29,2026-12-02,Varsayım veya uygulanmaz,"%20 komisyon ve 12 TRY/sipariş hizmet tamamen varsayım, Trendyol ücret tablosu değildir."
+Ücretler,T10,TY-TR Tevkifat %,0.01,oran,FI16 FI17 FI18 FI29,2026-12-02,Resmî belge / uygulanmaz,"%20 komisyon ve 12 TRY/sipariş hizmet tamamen varsayım, Trendyol ücret tablosu değildir."
+Üretim,E5,US-TEE Ürün / birleşik POD,11.29,USD,FI10,2026-12-02,Katalog tabanı + vergi varsayımı,Sade tek baskı. Üretici/renk/beden ve vergi checkout doğrulaması gerekir.
+Üretim,F5,US-TEE Baskı,0,USD,FI10,2026-12-02,Varsayım / birleşik maliyet,Sade tek baskı. Üretici/renk/beden ve vergi checkout doğrulaması gerekir.
+Üretim,G5,US-TEE İşçilik,0,USD,FI10,2026-12-02,Varsayım / birleşik maliyet,Sade tek baskı. Üretici/renk/beden ve vergi checkout doğrulaması gerekir.
+Üretim,H5,US-TEE Paketleme,0,USD,FI10,2026-12-02,Varsayım / birleşik maliyet,Sade tek baskı. Üretici/renk/beden ve vergi checkout doğrulaması gerekir.
+Üretim,I5,US-TEE Üretim vergi oranı,0.07,oran,FI10,2026-12-02,Varsayım / birleşik maliyet,Sade tek baskı. Üretici/renk/beden ve vergi checkout doğrulaması gerekir.
+Üretim,J5,US-TEE Vergi indirilebilir pay,0,oran,FI10,2026-12-02,Varsayım / birleşik maliyet,Sade tek baskı. Üretici/renk/beden ve vergi checkout doğrulaması gerekir.
+Üretim,E6,US-TOTE Ürün / birleşik POD,9.67,USD,FI11,2026-12-02,Katalog tabanı + vergi varsayımı,"OAD113 katalog tabanı, fiilî lokasyon ve teslimat adresiyle kontrol et."
+Üretim,F6,US-TOTE Baskı,0,USD,FI11,2026-12-02,Varsayım / birleşik maliyet,"OAD113 katalog tabanı, fiilî lokasyon ve teslimat adresiyle kontrol et."
+Üretim,G6,US-TOTE İşçilik,0,USD,FI11,2026-12-02,Varsayım / birleşik maliyet,"OAD113 katalog tabanı, fiilî lokasyon ve teslimat adresiyle kontrol et."
+Üretim,H6,US-TOTE Paketleme,0,USD,FI11,2026-12-02,Varsayım / birleşik maliyet,"OAD113 katalog tabanı, fiilî lokasyon ve teslimat adresiyle kontrol et."
+Üretim,I6,US-TOTE Üretim vergi oranı,0.07,oran,FI11,2026-12-02,Varsayım / birleşik maliyet,"OAD113 katalog tabanı, fiilî lokasyon ve teslimat adresiyle kontrol et."
+Üretim,J6,US-TOTE Vergi indirilebilir pay,0,oran,FI11,2026-12-02,Varsayım / birleşik maliyet,"OAD113 katalog tabanı, fiilî lokasyon ve teslimat adresiyle kontrol et."
+Üretim,E7,US-OVER Ürün / birleşik POD,24.79,USD,FI12,2026-12-02,Katalog tabanı + vergi varsayımı,AS Colour 5080 katalog tabanı. Gönderim ayrı varsayım.
+Üretim,F7,US-OVER Baskı,0,USD,FI12,2026-12-02,Varsayım / birleşik maliyet,AS Colour 5080 katalog tabanı. Gönderim ayrı varsayım.
+Üretim,G7,US-OVER İşçilik,0,USD,FI12,2026-12-02,Varsayım / birleşik maliyet,AS Colour 5080 katalog tabanı. Gönderim ayrı varsayım.
+Üretim,H7,US-OVER Paketleme,0,USD,FI12,2026-12-02,Varsayım / birleşik maliyet,AS Colour 5080 katalog tabanı. Gönderim ayrı varsayım.
+Üretim,I7,US-OVER Üretim vergi oranı,0.07,oran,FI12,2026-12-02,Varsayım / birleşik maliyet,AS Colour 5080 katalog tabanı. Gönderim ayrı varsayım.
+Üretim,J7,US-OVER Vergi indirilebilir pay,0,oran,FI12,2026-12-02,Varsayım / birleşik maliyet,AS Colour 5080 katalog tabanı. Gönderim ayrı varsayım.
+Üretim,E8,DE-TEE Ürün / birleşik POD,11.29,USD,FI10 FI19,2026-12-02,Katalog kıyası + vergi varsayımı,ABD/global taban DE üretici fiyatı değildir. Vergi iadesi varsayılmadı.
+Üretim,F8,DE-TEE Baskı,0,USD,FI10 FI19,2026-12-02,Varsayım / birleşik maliyet,ABD/global taban DE üretici fiyatı değildir. Vergi iadesi varsayılmadı.
+Üretim,G8,DE-TEE İşçilik,0,USD,FI10 FI19,2026-12-02,Varsayım / birleşik maliyet,ABD/global taban DE üretici fiyatı değildir. Vergi iadesi varsayılmadı.
+Üretim,H8,DE-TEE Paketleme,0,USD,FI10 FI19,2026-12-02,Varsayım / birleşik maliyet,ABD/global taban DE üretici fiyatı değildir. Vergi iadesi varsayılmadı.
+Üretim,I8,DE-TEE Üretim vergi oranı,0.19,oran,FI10 FI19,2026-12-02,Varsayım / birleşik maliyet,ABD/global taban DE üretici fiyatı değildir. Vergi iadesi varsayılmadı.
+Üretim,J8,DE-TEE Vergi indirilebilir pay,0,oran,FI10 FI19,2026-12-02,Varsayım / birleşik maliyet,ABD/global taban DE üretici fiyatı değildir. Vergi iadesi varsayılmadı.
+Üretim,E9,DE-TOTE Ürün / birleşik POD,11.0,USD,FI11 FI19,2026-12-02,Yerel teklif öncesi varsayım,OAD113 global fiyatı kıyas; AB sağlayıcı teklifi gerekli.
+Üretim,F9,DE-TOTE Baskı,0,USD,FI11 FI19,2026-12-02,Varsayım / birleşik maliyet,OAD113 global fiyatı kıyas; AB sağlayıcı teklifi gerekli.
+Üretim,G9,DE-TOTE İşçilik,0,USD,FI11 FI19,2026-12-02,Varsayım / birleşik maliyet,OAD113 global fiyatı kıyas; AB sağlayıcı teklifi gerekli.
+Üretim,H9,DE-TOTE Paketleme,0,USD,FI11 FI19,2026-12-02,Varsayım / birleşik maliyet,OAD113 global fiyatı kıyas; AB sağlayıcı teklifi gerekli.
+Üretim,I9,DE-TOTE Üretim vergi oranı,0.19,oran,FI11 FI19,2026-12-02,Varsayım / birleşik maliyet,OAD113 global fiyatı kıyas; AB sağlayıcı teklifi gerekli.
+Üretim,J9,DE-TOTE Vergi indirilebilir pay,0,oran,FI11 FI19,2026-12-02,Varsayım / birleşik maliyet,OAD113 global fiyatı kıyas; AB sağlayıcı teklifi gerekli.
+Üretim,E10,DE-OVER Ürün / birleşik POD,26.0,USD,FI12 FI19,2026-12-02,Yerel teklif öncesi varsayım,Bölgesel ürün ve SKU seçimi teklif gerektirir.
+Üretim,F10,DE-OVER Baskı,0,USD,FI12 FI19,2026-12-02,Varsayım / birleşik maliyet,Bölgesel ürün ve SKU seçimi teklif gerektirir.
+Üretim,G10,DE-OVER İşçilik,0,USD,FI12 FI19,2026-12-02,Varsayım / birleşik maliyet,Bölgesel ürün ve SKU seçimi teklif gerektirir.
+Üretim,H10,DE-OVER Paketleme,0,USD,FI12 FI19,2026-12-02,Varsayım / birleşik maliyet,Bölgesel ürün ve SKU seçimi teklif gerektirir.
+Üretim,I10,DE-OVER Üretim vergi oranı,0.19,oran,FI12 FI19,2026-12-02,Varsayım / birleşik maliyet,Bölgesel ürün ve SKU seçimi teklif gerektirir.
+Üretim,J10,DE-OVER Vergi indirilebilir pay,0,oran,FI12 FI19,2026-12-02,Varsayım / birleşik maliyet,Bölgesel ürün ve SKU seçimi teklif gerektirir.
+Üretim,E11,TR-TEE Ürün / birleşik POD,145,TRY,FI18 FI23,2026-12-02,B2B hedef varsayımı,Perakende fiyatı maliyet olarak kullanma. Üretim faturasındaki kalemlerin efektif KDV'sini teyit et.
+Üretim,F11,TR-TEE Baskı,55,TRY,FI18 FI23,2026-12-02,Varsayım / birleşik maliyet,Perakende fiyatı maliyet olarak kullanma. Üretim faturasındaki kalemlerin efektif KDV'sini teyit et.
+Üretim,G11,TR-TEE İşçilik,20,TRY,FI18 FI23,2026-12-02,Varsayım / birleşik maliyet,Perakende fiyatı maliyet olarak kullanma. Üretim faturasındaki kalemlerin efektif KDV'sini teyit et.
+Üretim,H11,TR-TEE Paketleme,12,TRY,FI18 FI23,2026-12-02,Varsayım / birleşik maliyet,Perakende fiyatı maliyet olarak kullanma. Üretim faturasındaki kalemlerin efektif KDV'sini teyit et.
+Üretim,I11,TR-TEE Üretim vergi oranı,0.1,oran,FI18 FI23,2026-12-02,Varsayım / birleşik maliyet,Perakende fiyatı maliyet olarak kullanma. Üretim faturasındaki kalemlerin efektif KDV'sini teyit et.
+Üretim,J11,TR-TEE Vergi indirilebilir pay,1,oran,FI18 FI23,2026-12-02,Varsayım / birleşik maliyet,Perakende fiyatı maliyet olarak kullanma. Üretim faturasındaki kalemlerin efektif KDV'sini teyit et.
+Üretim,E12,TR-TOTE Ürün / birleşik POD,88,TRY,FI18 FI25,2026-12-02,B2B hedef varsayımı,Bez çanta için %20 model girdisi; SKU ve fatura teyidi gerekir.
+Üretim,F12,TR-TOTE Baskı,45,TRY,FI18 FI25,2026-12-02,Varsayım / birleşik maliyet,Bez çanta için %20 model girdisi; SKU ve fatura teyidi gerekir.
+Üretim,G12,TR-TOTE İşçilik,16,TRY,FI18 FI25,2026-12-02,Varsayım / birleşik maliyet,Bez çanta için %20 model girdisi; SKU ve fatura teyidi gerekir.
+Üretim,H12,TR-TOTE Paketleme,10,TRY,FI18 FI25,2026-12-02,Varsayım / birleşik maliyet,Bez çanta için %20 model girdisi; SKU ve fatura teyidi gerekir.
+Üretim,I12,TR-TOTE Üretim vergi oranı,0.2,oran,FI18 FI25,2026-12-02,Varsayım / birleşik maliyet,Bez çanta için %20 model girdisi; SKU ve fatura teyidi gerekir.
+Üretim,J12,TR-TOTE Vergi indirilebilir pay,1,oran,FI18 FI25,2026-12-02,Varsayım / birleşik maliyet,Bez çanta için %20 model girdisi; SKU ve fatura teyidi gerekir.
+Üretim,E13,TR-OVER Ürün / birleşik POD,245,TRY,FI18 FI24,2026-12-02,B2B hedef varsayımı,"Kumaş gramajı, renk, beden ve baskı alanı teklifini al."
+Üretim,F13,TR-OVER Baskı,65,TRY,FI18 FI24,2026-12-02,Varsayım / birleşik maliyet,"Kumaş gramajı, renk, beden ve baskı alanı teklifini al."
+Üretim,G13,TR-OVER İşçilik,24,TRY,FI18 FI24,2026-12-02,Varsayım / birleşik maliyet,"Kumaş gramajı, renk, beden ve baskı alanı teklifini al."
+Üretim,H13,TR-OVER Paketleme,13,TRY,FI18 FI24,2026-12-02,Varsayım / birleşik maliyet,"Kumaş gramajı, renk, beden ve baskı alanı teklifini al."
+Üretim,I13,TR-OVER Üretim vergi oranı,0.1,oran,FI18 FI24,2026-12-02,Varsayım / birleşik maliyet,"Kumaş gramajı, renk, beden ve baskı alanı teklifini al."
+Üretim,J13,TR-OVER Vergi indirilebilir pay,1,oran,FI18 FI24,2026-12-02,Varsayım / birleşik maliyet,"Kumaş gramajı, renk, beden ve baskı alanı teklifini al."
+Kargo,D5,US-TEE Gidiş maliyeti,4.95,USD,FI13,2026-12-02,Açık tarife + varsayım,"ABD Standard ilk kalem, iade ve vergi varsayım."
+Kargo,E5,US-TEE Satıcı gümrük/işlem,0,USD,FI13,2026-12-02,Açık tarife + varsayım,"ABD Standard ilk kalem, iade ve vergi varsayım."
+Kargo,F5,US-TEE Taşıma vergi,0.07,oran,FI13,2026-12-02,Varsayım / uygulanmaz,"ABD Standard ilk kalem, iade ve vergi varsayım."
+Kargo,G5,US-TEE Vergi indirilebilir pay,0,oran,FI13,2026-12-02,Varsayım / uygulanmaz,"ABD Standard ilk kalem, iade ve vergi varsayım."
+Kargo,H5,US-TEE İade nakliye,6,USD,FI13,2026-12-02,Varsayım / uygulanmaz,"ABD Standard ilk kalem, iade ve vergi varsayım."
+Kargo,D6,US-TOTE Gidiş maliyeti,4.95,USD,FI13,2026-12-02,Açık tarife + varsayım,"Cotton Canvas Tote Bag Standard, iade ve vergi varsayım."
+Kargo,E6,US-TOTE Satıcı gümrük/işlem,0,USD,FI13,2026-12-02,Açık tarife + varsayım,"Cotton Canvas Tote Bag Standard, iade ve vergi varsayım."
+Kargo,F6,US-TOTE Taşıma vergi,0.07,oran,FI13,2026-12-02,Varsayım / uygulanmaz,"Cotton Canvas Tote Bag Standard, iade ve vergi varsayım."
+Kargo,G6,US-TOTE Vergi indirilebilir pay,0,oran,FI13,2026-12-02,Varsayım / uygulanmaz,"Cotton Canvas Tote Bag Standard, iade ve vergi varsayım."
+Kargo,H6,US-TOTE İade nakliye,6,USD,FI13,2026-12-02,Varsayım / uygulanmaz,"Cotton Canvas Tote Bag Standard, iade ve vergi varsayım."
+Kargo,D7,US-OVER Gidiş maliyeti,5.5,USD,FI12 FI13,2026-12-02,Varyant varsayımı,5080 uygun sağlayıcı kargo ve SLA teklifi zorunlu.
+Kargo,E7,US-OVER Satıcı gümrük/işlem,0,USD,FI12 FI13,2026-12-02,Varyant varsayımı,5080 uygun sağlayıcı kargo ve SLA teklifi zorunlu.
+Kargo,F7,US-OVER Taşıma vergi,0.07,oran,FI12 FI13,2026-12-02,Varsayım / uygulanmaz,5080 uygun sağlayıcı kargo ve SLA teklifi zorunlu.
+Kargo,G7,US-OVER Vergi indirilebilir pay,0,oran,FI12 FI13,2026-12-02,Varsayım / uygulanmaz,5080 uygun sağlayıcı kargo ve SLA teklifi zorunlu.
+Kargo,H7,US-OVER İade nakliye,7,USD,FI12 FI13,2026-12-02,Varsayım / uygulanmaz,5080 uygun sağlayıcı kargo ve SLA teklifi zorunlu.
+Kargo,D8,DE-TEE Gidiş maliyeti,3.89,USD,FI15 FI19,2026-12-02,Açık tarife + varsayım,Textildruck Europa kargo tabanı; ürün maliyeti aynı sağlayıcıya doğrulanmadı.
+Kargo,E8,DE-TEE Satıcı gümrük/işlem,0,USD,FI15 FI19,2026-12-02,Açık tarife + varsayım,Textildruck Europa kargo tabanı; ürün maliyeti aynı sağlayıcıya doğrulanmadı.
+Kargo,F8,DE-TEE Taşıma vergi,0.19,oran,FI15 FI19,2026-12-02,Varsayım / uygulanmaz,Textildruck Europa kargo tabanı; ürün maliyeti aynı sağlayıcıya doğrulanmadı.
+Kargo,G8,DE-TEE Vergi indirilebilir pay,0,oran,FI15 FI19,2026-12-02,Varsayım / uygulanmaz,Textildruck Europa kargo tabanı; ürün maliyeti aynı sağlayıcıya doğrulanmadı.
+Kargo,H8,DE-TEE İade nakliye,7,USD,FI15 FI19,2026-12-02,Varsayım / uygulanmaz,Textildruck Europa kargo tabanı; ürün maliyeti aynı sağlayıcıya doğrulanmadı.
+Kargo,D9,DE-TOTE Gidiş maliyeti,4.99,USD,FI14 FI19,2026-12-02,Kargo kıyası + varsayım,Printful tarife kıyası; aynı ürün/sağlayıcı teklifi gerekir.
+Kargo,E9,DE-TOTE Satıcı gümrük/işlem,0,USD,FI14 FI19,2026-12-02,Kargo kıyası + varsayım,Printful tarife kıyası; aynı ürün/sağlayıcı teklifi gerekir.
+Kargo,F9,DE-TOTE Taşıma vergi,0.19,oran,FI14 FI19,2026-12-02,Varsayım / uygulanmaz,Printful tarife kıyası; aynı ürün/sağlayıcı teklifi gerekir.
+Kargo,G9,DE-TOTE Vergi indirilebilir pay,0,oran,FI14 FI19,2026-12-02,Varsayım / uygulanmaz,Printful tarife kıyası; aynı ürün/sağlayıcı teklifi gerekir.
+Kargo,H9,DE-TOTE İade nakliye,7,USD,FI14 FI19,2026-12-02,Varsayım / uygulanmaz,Printful tarife kıyası; aynı ürün/sağlayıcı teklifi gerekir.
+Kargo,D10,DE-OVER Gidiş maliyeti,5.99,USD,FI14 FI19,2026-12-02,Varyant varsayımı,"Oversize kesin kargo doğrulanmadı, teklif gerekir."
+Kargo,E10,DE-OVER Satıcı gümrük/işlem,0,USD,FI14 FI19,2026-12-02,Varyant varsayımı,"Oversize kesin kargo doğrulanmadı, teklif gerekir."
+Kargo,F10,DE-OVER Taşıma vergi,0.19,oran,FI14 FI19,2026-12-02,Varsayım / uygulanmaz,"Oversize kesin kargo doğrulanmadı, teklif gerekir."
+Kargo,G10,DE-OVER Vergi indirilebilir pay,0,oran,FI14 FI19,2026-12-02,Varsayım / uygulanmaz,"Oversize kesin kargo doğrulanmadı, teklif gerekir."
+Kargo,H10,DE-OVER İade nakliye,8,USD,FI14 FI19,2026-12-02,Varsayım / uygulanmaz,"Oversize kesin kargo doğrulanmadı, teklif gerekir."
+Kargo,D11,TR-TEE Gidiş maliyeti,90,TRY,LG04 FI18,2026-12-02,Anlaşmalı hedef varsayımı,Bağlayıcı teklif yok. Modelde stres için ayrı perakende kargo kıyası var.
+Kargo,E11,TR-TEE Satıcı gümrük/işlem,0,TRY,LG04 FI18,2026-12-02,Anlaşmalı hedef varsayımı,Bağlayıcı teklif yok. Modelde stres için ayrı perakende kargo kıyası var.
+Kargo,F11,TR-TEE Taşıma vergi,0.2,oran,LG04 FI18,2026-12-02,Varsayım / uygulanmaz,Bağlayıcı teklif yok. Modelde stres için ayrı perakende kargo kıyası var.
+Kargo,G11,TR-TEE Vergi indirilebilir pay,1,oran,LG04 FI18,2026-12-02,Varsayım / uygulanmaz,Bağlayıcı teklif yok. Modelde stres için ayrı perakende kargo kıyası var.
+Kargo,H11,TR-TEE İade nakliye,90,TRY,LG04 FI18,2026-12-02,Varsayım / uygulanmaz,Bağlayıcı teklif yok. Modelde stres için ayrı perakende kargo kıyası var.
+Kargo,D12,TR-TOTE Gidiş maliyeti,90,TRY,LG04 FI18,2026-12-02,Anlaşmalı hedef varsayımı,Bağlayıcı teklif yok.
+Kargo,E12,TR-TOTE Satıcı gümrük/işlem,0,TRY,LG04 FI18,2026-12-02,Anlaşmalı hedef varsayımı,Bağlayıcı teklif yok.
+Kargo,F12,TR-TOTE Taşıma vergi,0.2,oran,LG04 FI18,2026-12-02,Varsayım / uygulanmaz,Bağlayıcı teklif yok.
+Kargo,G12,TR-TOTE Vergi indirilebilir pay,1,oran,LG04 FI18,2026-12-02,Varsayım / uygulanmaz,Bağlayıcı teklif yok.
+Kargo,H12,TR-TOTE İade nakliye,90,TRY,LG04 FI18,2026-12-02,Varsayım / uygulanmaz,Bağlayıcı teklif yok.
+Kargo,D13,TR-OVER Gidiş maliyeti,90,TRY,LG04 FI18,2026-12-02,Anlaşmalı hedef varsayımı,Bağlayıcı teklif yok.
+Kargo,E13,TR-OVER Satıcı gümrük/işlem,0,TRY,LG04 FI18,2026-12-02,Anlaşmalı hedef varsayımı,Bağlayıcı teklif yok.
+Kargo,F13,TR-OVER Taşıma vergi,0.2,oran,LG04 FI18,2026-12-02,Varsayım / uygulanmaz,Bağlayıcı teklif yok.
+Kargo,G13,TR-OVER Vergi indirilebilir pay,1,oran,LG04 FI18,2026-12-02,Varsayım / uygulanmaz,Bağlayıcı teklif yok.
+Kargo,H13,TR-OVER İade nakliye,105,TRY,LG04 FI18,2026-12-02,Varsayım / uygulanmaz,Bağlayıcı teklif yok.
+Kargo,D14,EX-TEE Gidiş maliyeti,,USD,LG03,2026-12-02,DDP teklif gerekli,Gidiş ve satıcıya yansıyan tüm gümrük/işlem masraflarını ayrı doğrula ve gir. İade nakliye varsayımı.
+Kargo,E14,EX-TEE Satıcı gümrük/işlem,,USD,LG03,2026-12-02,DDP teklif gerekli,Gidiş ve satıcıya yansıyan tüm gümrük/işlem masraflarını ayrı doğrula ve gir. İade nakliye varsayımı.
+Kargo,F14,EX-TEE Taşıma vergi,0,oran,LG03,2026-12-02,Varsayım / uygulanmaz,Gidiş ve satıcıya yansıyan tüm gümrük/işlem masraflarını ayrı doğrula ve gir. İade nakliye varsayımı.
+Kargo,G14,EX-TEE Vergi indirilebilir pay,0,oran,LG03,2026-12-02,Varsayım / uygulanmaz,Gidiş ve satıcıya yansıyan tüm gümrük/işlem masraflarını ayrı doğrula ve gir. İade nakliye varsayımı.
+Kargo,H14,EX-TEE İade nakliye,22,USD,LG03,2026-12-02,Varsayım / uygulanmaz,Gidiş ve satıcıya yansıyan tüm gümrük/işlem masraflarını ayrı doğrula ve gir. İade nakliye varsayımı.
+Kargo,D15,EX-TOTE Gidiş maliyeti,,USD,LG03,2026-12-02,DDP teklif gerekli,Iade nakliye konumu ve ödeme sorumluluğu doğrulanmalı.
+Kargo,E15,EX-TOTE Satıcı gümrük/işlem,,USD,LG03,2026-12-02,DDP teklif gerekli,Iade nakliye konumu ve ödeme sorumluluğu doğrulanmalı.
+Kargo,F15,EX-TOTE Taşıma vergi,0,oran,LG03,2026-12-02,Varsayım / uygulanmaz,Iade nakliye konumu ve ödeme sorumluluğu doğrulanmalı.
+Kargo,G15,EX-TOTE Vergi indirilebilir pay,0,oran,LG03,2026-12-02,Varsayım / uygulanmaz,Iade nakliye konumu ve ödeme sorumluluğu doğrulanmalı.
+Kargo,H15,EX-TOTE İade nakliye,22,USD,LG03,2026-12-02,Varsayım / uygulanmaz,Iade nakliye konumu ve ödeme sorumluluğu doğrulanmalı.
+Kargo,D16,EX-OVER Gidiş maliyeti,,USD,LG03,2026-12-02,DDP teklif gerekli,Iade nakliye konumu ve ödeme sorumluluğu doğrulanmalı.
+Kargo,E16,EX-OVER Satıcı gümrük/işlem,,USD,LG03,2026-12-02,DDP teklif gerekli,Iade nakliye konumu ve ödeme sorumluluğu doğrulanmalı.
+Kargo,F16,EX-OVER Taşıma vergi,0,oran,LG03,2026-12-02,Varsayım / uygulanmaz,Iade nakliye konumu ve ödeme sorumluluğu doğrulanmalı.
+Kargo,G16,EX-OVER Vergi indirilebilir pay,0,oran,LG03,2026-12-02,Varsayım / uygulanmaz,Iade nakliye konumu ve ödeme sorumluluğu doğrulanmalı.
+Kargo,H16,EX-OVER İade nakliye,28,USD,LG03,2026-12-02,Varsayım / uygulanmaz,Iade nakliye konumu ve ödeme sorumluluğu doğrulanmalı.
+Pilotlar,F5,ET-US-TEE Ürün brüt,28.99,USD,Model,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,G5,ET-US-TEE Ücretli kargo,4.99,USD,Model,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,H5,ET-US-TEE İçkin satış KDV,0,oran,FI18 FI19,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,I5,ET-US-TEE Dış alıcı vergisi,0.07,oran,FI30,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,J5,ET-US-TEE İçkin satış KDV satıcı tahsil payı,0,oran,Model,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,K5,ET-US-TEE İade oranı,0.08,oran,Model,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,L5,ET-US-TEE İadede ücret kredisi,0.6,oran,FI30,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,M5,ET-US-TEE İadesiz yeniden üretim,0.02,oran,Model,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,N5,ET-US-TEE Ücretli reklam payı,0.25,oran,Model,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,O5,ET-US-TEE Ücretli sipariş CAC,5,USD,Model,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,P5,ET-US-TEE Offsite Ads atıf payı,0,oran,Model,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,Q5,ET-US-TEE Net ek sipariş gideri,0,USD,Model,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,R5,ET-US-TEE Tedarikçi kur farkı,0.02,oran,Model,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,S5,ET-US-TEE Ek aylık diğer,0,TRY,Model,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,T5,ET-US-TEE Ödeme gecikme gün,28,gün,FI05 FI21 FI22,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,U5,ET-US-TEE Rezerv payı,0.2,oran,FI22,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,V5,ET-US-TEE Ek rezerv günü,30,gün,FI22,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,W5,ET-US-TEE Transfer başı ücret TRY,42,TRY,FI02,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,X5,ET-US-TEE Ayda ücretli transfer,0,adet,Model,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,F6,ET-US-TOTE Ürün brüt,25.99,USD,Model,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,G6,ET-US-TOTE Ücretli kargo,4.99,USD,Model,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,H6,ET-US-TOTE İçkin satış KDV,0,oran,FI18 FI19,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,I6,ET-US-TOTE Dış alıcı vergisi,0.07,oran,FI30,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,J6,ET-US-TOTE İçkin satış KDV satıcı tahsil payı,0,oran,Model,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,K6,ET-US-TOTE İade oranı,0.04,oran,Model,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,L6,ET-US-TOTE İadede ücret kredisi,0.6,oran,FI30,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,M6,ET-US-TOTE İadesiz yeniden üretim,0.02,oran,Model,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,N6,ET-US-TOTE Ücretli reklam payı,0.25,oran,Model,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,O6,ET-US-TOTE Ücretli sipariş CAC,5,USD,Model,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,P6,ET-US-TOTE Offsite Ads atıf payı,0,oran,Model,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,Q6,ET-US-TOTE Net ek sipariş gideri,0,USD,Model,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,R6,ET-US-TOTE Tedarikçi kur farkı,0.02,oran,Model,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,S6,ET-US-TOTE Ek aylık diğer,0,TRY,Model,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,T6,ET-US-TOTE Ödeme gecikme gün,28,gün,FI05 FI21 FI22,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,U6,ET-US-TOTE Rezerv payı,0.2,oran,FI22,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,V6,ET-US-TOTE Ek rezerv günü,30,gün,FI22,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,W6,ET-US-TOTE Transfer başı ücret TRY,42,TRY,FI02,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,X6,ET-US-TOTE Ayda ücretli transfer,0,adet,Model,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,F7,ET-US-OVER Ürün brüt,39.99,USD,Model,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,G7,ET-US-OVER Ücretli kargo,5.99,USD,Model,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,H7,ET-US-OVER İçkin satış KDV,0,oran,FI18 FI19,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,I7,ET-US-OVER Dış alıcı vergisi,0.07,oran,FI30,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,J7,ET-US-OVER İçkin satış KDV satıcı tahsil payı,0,oran,Model,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,K7,ET-US-OVER İade oranı,0.08,oran,Model,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,L7,ET-US-OVER İadede ücret kredisi,0.6,oran,FI30,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,M7,ET-US-OVER İadesiz yeniden üretim,0.02,oran,Model,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,N7,ET-US-OVER Ücretli reklam payı,0.25,oran,Model,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,O7,ET-US-OVER Ücretli sipariş CAC,5,USD,Model,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,P7,ET-US-OVER Offsite Ads atıf payı,0,oran,Model,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,Q7,ET-US-OVER Net ek sipariş gideri,0,USD,Model,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,R7,ET-US-OVER Tedarikçi kur farkı,0.02,oran,Model,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,S7,ET-US-OVER Ek aylık diğer,0,TRY,Model,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,T7,ET-US-OVER Ödeme gecikme gün,28,gün,FI05 FI21 FI22,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,U7,ET-US-OVER Rezerv payı,0.2,oran,FI22,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,V7,ET-US-OVER Ek rezerv günü,30,gün,FI22,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,W7,ET-US-OVER Transfer başı ücret TRY,42,TRY,FI02,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,X7,ET-US-OVER Ayda ücretli transfer,0,adet,Model,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,F8,ET-DE-TEE Ürün brüt,28.99,EUR,Model,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,G8,ET-DE-TEE Ücretli kargo,4.49,EUR,Model,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,H8,ET-DE-TEE İçkin satış KDV,0.19,oran,FI18 FI19,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,I8,ET-DE-TEE Dış alıcı vergisi,0,oran,FI30,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,J8,ET-DE-TEE İçkin satış KDV satıcı tahsil payı,0,oran,Model,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,K8,ET-DE-TEE İade oranı,0.08,oran,Model,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,L8,ET-DE-TEE İadede ücret kredisi,0.6,oran,FI30,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,M8,ET-DE-TEE İadesiz yeniden üretim,0.02,oran,Model,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,N8,ET-DE-TEE Ücretli reklam payı,0.25,oran,Model,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,O8,ET-DE-TEE Ücretli sipariş CAC,4.5,EUR,Model,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,P8,ET-DE-TEE Offsite Ads atıf payı,0,oran,Model,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,Q8,ET-DE-TEE Net ek sipariş gideri,0,EUR,Model,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,R8,ET-DE-TEE Tedarikçi kur farkı,0.02,oran,Model,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,S8,ET-DE-TEE Ek aylık diğer,0,TRY,Model,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,T8,ET-DE-TEE Ödeme gecikme gün,28,gün,FI05 FI21 FI22,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,U8,ET-DE-TEE Rezerv payı,0.2,oran,FI22,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,V8,ET-DE-TEE Ek rezerv günü,30,gün,FI22,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,W8,ET-DE-TEE Transfer başı ücret TRY,42,TRY,FI02,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,X8,ET-DE-TEE Ayda ücretli transfer,0,adet,Model,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,F9,ET-DE-TOTE Ürün brüt,25.99,EUR,Model,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,G9,ET-DE-TOTE Ücretli kargo,4.49,EUR,Model,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,H9,ET-DE-TOTE İçkin satış KDV,0.19,oran,FI18 FI19,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,I9,ET-DE-TOTE Dış alıcı vergisi,0,oran,FI30,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,J9,ET-DE-TOTE İçkin satış KDV satıcı tahsil payı,0,oran,Model,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,K9,ET-DE-TOTE İade oranı,0.04,oran,Model,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,L9,ET-DE-TOTE İadede ücret kredisi,0.6,oran,FI30,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,M9,ET-DE-TOTE İadesiz yeniden üretim,0.02,oran,Model,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,N9,ET-DE-TOTE Ücretli reklam payı,0.25,oran,Model,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,O9,ET-DE-TOTE Ücretli sipariş CAC,4.5,EUR,Model,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,P9,ET-DE-TOTE Offsite Ads atıf payı,0,oran,Model,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,Q9,ET-DE-TOTE Net ek sipariş gideri,0,EUR,Model,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,R9,ET-DE-TOTE Tedarikçi kur farkı,0.02,oran,Model,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,S9,ET-DE-TOTE Ek aylık diğer,0,TRY,Model,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,T9,ET-DE-TOTE Ödeme gecikme gün,28,gün,FI05 FI21 FI22,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,U9,ET-DE-TOTE Rezerv payı,0.2,oran,FI22,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,V9,ET-DE-TOTE Ek rezerv günü,30,gün,FI22,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,W9,ET-DE-TOTE Transfer başı ücret TRY,42,TRY,FI02,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,X9,ET-DE-TOTE Ayda ücretli transfer,0,adet,Model,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,F10,ET-DE-OVER Ürün brüt,39.99,EUR,Model,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,G10,ET-DE-OVER Ücretli kargo,5.49,EUR,Model,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,H10,ET-DE-OVER İçkin satış KDV,0.19,oran,FI18 FI19,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,I10,ET-DE-OVER Dış alıcı vergisi,0,oran,FI30,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,J10,ET-DE-OVER İçkin satış KDV satıcı tahsil payı,0,oran,Model,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,K10,ET-DE-OVER İade oranı,0.08,oran,Model,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,L10,ET-DE-OVER İadede ücret kredisi,0.6,oran,FI30,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,M10,ET-DE-OVER İadesiz yeniden üretim,0.02,oran,Model,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,N10,ET-DE-OVER Ücretli reklam payı,0.25,oran,Model,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,O10,ET-DE-OVER Ücretli sipariş CAC,4.5,EUR,Model,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,P10,ET-DE-OVER Offsite Ads atıf payı,0,oran,Model,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,Q10,ET-DE-OVER Net ek sipariş gideri,0,EUR,Model,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,R10,ET-DE-OVER Tedarikçi kur farkı,0.02,oran,Model,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,S10,ET-DE-OVER Ek aylık diğer,0,TRY,Model,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,T10,ET-DE-OVER Ödeme gecikme gün,28,gün,FI05 FI21 FI22,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,U10,ET-DE-OVER Rezerv payı,0.2,oran,FI22,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,V10,ET-DE-OVER Ek rezerv günü,30,gün,FI22,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,W10,ET-DE-OVER Transfer başı ücret TRY,42,TRY,FI02,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,X10,ET-DE-OVER Ayda ücretli transfer,0,adet,Model,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,F11,AM-US-TEE Ürün brüt,24.99,USD,Model,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,G11,AM-US-TEE Ücretli kargo,4.99,USD,Model,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,H11,AM-US-TEE İçkin satış KDV,0,oran,FI18 FI19,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,I11,AM-US-TEE Dış alıcı vergisi,0,oran,FI30,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,J11,AM-US-TEE İçkin satış KDV satıcı tahsil payı,0,oran,Model,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,K11,AM-US-TEE İade oranı,0.08,oran,Model,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,L11,AM-US-TEE İadede ücret kredisi,0.6,oran,FI30,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,M11,AM-US-TEE İadesiz yeniden üretim,0.02,oran,Model,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,N11,AM-US-TEE Ücretli reklam payı,0.25,oran,Model,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,O11,AM-US-TEE Ücretli sipariş CAC,5,USD,Model,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,P11,AM-US-TEE Offsite Ads atıf payı,0,oran,Model,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,Q11,AM-US-TEE Net ek sipariş gideri,0,USD,Model,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,R11,AM-US-TEE Tedarikçi kur farkı,0.02,oran,Model,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,S11,AM-US-TEE Ek aylık diğer,0,TRY,Model,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,T11,AM-US-TEE Ödeme gecikme gün,20,gün,FI05 FI21 FI22,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,U11,AM-US-TEE Rezerv payı,0.1,oran,FI22,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,V11,AM-US-TEE Ek rezerv günü,15,gün,FI22,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,W11,AM-US-TEE Transfer başı ücret TRY,0,TRY,FI02,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,X11,AM-US-TEE Ayda ücretli transfer,0,adet,Model,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,F12,AM-US-TOTE Ürün brüt,21.99,USD,Model,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,G12,AM-US-TOTE Ücretli kargo,4.99,USD,Model,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,H12,AM-US-TOTE İçkin satış KDV,0,oran,FI18 FI19,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,I12,AM-US-TOTE Dış alıcı vergisi,0,oran,FI30,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,J12,AM-US-TOTE İçkin satış KDV satıcı tahsil payı,0,oran,Model,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,K12,AM-US-TOTE İade oranı,0.04,oran,Model,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,L12,AM-US-TOTE İadede ücret kredisi,0.6,oran,FI30,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,M12,AM-US-TOTE İadesiz yeniden üretim,0.02,oran,Model,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,N12,AM-US-TOTE Ücretli reklam payı,0.25,oran,Model,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,O12,AM-US-TOTE Ücretli sipariş CAC,5,USD,Model,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,P12,AM-US-TOTE Offsite Ads atıf payı,0,oran,Model,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,Q12,AM-US-TOTE Net ek sipariş gideri,0,USD,Model,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,R12,AM-US-TOTE Tedarikçi kur farkı,0.02,oran,Model,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,S12,AM-US-TOTE Ek aylık diğer,0,TRY,Model,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,T12,AM-US-TOTE Ödeme gecikme gün,20,gün,FI05 FI21 FI22,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,U12,AM-US-TOTE Rezerv payı,0.1,oran,FI22,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,V12,AM-US-TOTE Ek rezerv günü,15,gün,FI22,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,W12,AM-US-TOTE Transfer başı ücret TRY,0,TRY,FI02,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,X12,AM-US-TOTE Ayda ücretli transfer,0,adet,Model,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,F13,AM-US-OVER Ürün brüt,34.99,USD,Model,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,G13,AM-US-OVER Ücretli kargo,5.99,USD,Model,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,H13,AM-US-OVER İçkin satış KDV,0,oran,FI18 FI19,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,I13,AM-US-OVER Dış alıcı vergisi,0,oran,FI30,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,J13,AM-US-OVER İçkin satış KDV satıcı tahsil payı,0,oran,Model,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,K13,AM-US-OVER İade oranı,0.08,oran,Model,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,L13,AM-US-OVER İadede ücret kredisi,0.6,oran,FI30,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,M13,AM-US-OVER İadesiz yeniden üretim,0.02,oran,Model,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,N13,AM-US-OVER Ücretli reklam payı,0.25,oran,Model,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,O13,AM-US-OVER Ücretli sipariş CAC,5,USD,Model,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,P13,AM-US-OVER Offsite Ads atıf payı,0,oran,Model,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,Q13,AM-US-OVER Net ek sipariş gideri,0,USD,Model,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,R13,AM-US-OVER Tedarikçi kur farkı,0.02,oran,Model,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,S13,AM-US-OVER Ek aylık diğer,0,TRY,Model,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,T13,AM-US-OVER Ödeme gecikme gün,20,gün,FI05 FI21 FI22,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,U13,AM-US-OVER Rezerv payı,0.1,oran,FI22,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,V13,AM-US-OVER Ek rezerv günü,15,gün,FI22,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,W13,AM-US-OVER Transfer başı ücret TRY,0,TRY,FI02,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,X13,AM-US-OVER Ayda ücretli transfer,0,adet,Model,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,F14,AM-DE-TEE Ürün brüt,26.99,EUR,Model,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,G14,AM-DE-TEE Ücretli kargo,4.49,EUR,Model,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,H14,AM-DE-TEE İçkin satış KDV,0.19,oran,FI18 FI19,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,I14,AM-DE-TEE Dış alıcı vergisi,0,oran,FI30,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,J14,AM-DE-TEE İçkin satış KDV satıcı tahsil payı,0,oran,Model,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,K14,AM-DE-TEE İade oranı,0.08,oran,Model,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,L14,AM-DE-TEE İadede ücret kredisi,0.6,oran,FI30,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,M14,AM-DE-TEE İadesiz yeniden üretim,0.02,oran,Model,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,N14,AM-DE-TEE Ücretli reklam payı,0.25,oran,Model,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,O14,AM-DE-TEE Ücretli sipariş CAC,4.5,EUR,Model,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,P14,AM-DE-TEE Offsite Ads atıf payı,0,oran,Model,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,Q14,AM-DE-TEE Net ek sipariş gideri,0,EUR,Model,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,R14,AM-DE-TEE Tedarikçi kur farkı,0.02,oran,Model,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,S14,AM-DE-TEE Ek aylık diğer,0,TRY,Model,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,T14,AM-DE-TEE Ödeme gecikme gün,20,gün,FI05 FI21 FI22,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,U14,AM-DE-TEE Rezerv payı,0.1,oran,FI22,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,V14,AM-DE-TEE Ek rezerv günü,15,gün,FI22,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,W14,AM-DE-TEE Transfer başı ücret TRY,0,TRY,FI02,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,X14,AM-DE-TEE Ayda ücretli transfer,0,adet,Model,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,F15,AM-DE-TOTE Ürün brüt,22.99,EUR,Model,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,G15,AM-DE-TOTE Ücretli kargo,4.49,EUR,Model,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,H15,AM-DE-TOTE İçkin satış KDV,0.19,oran,FI18 FI19,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,I15,AM-DE-TOTE Dış alıcı vergisi,0,oran,FI30,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,J15,AM-DE-TOTE İçkin satış KDV satıcı tahsil payı,0,oran,Model,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,K15,AM-DE-TOTE İade oranı,0.04,oran,Model,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,L15,AM-DE-TOTE İadede ücret kredisi,0.6,oran,FI30,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,M15,AM-DE-TOTE İadesiz yeniden üretim,0.02,oran,Model,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,N15,AM-DE-TOTE Ücretli reklam payı,0.25,oran,Model,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,O15,AM-DE-TOTE Ücretli sipariş CAC,4.5,EUR,Model,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,P15,AM-DE-TOTE Offsite Ads atıf payı,0,oran,Model,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,Q15,AM-DE-TOTE Net ek sipariş gideri,0,EUR,Model,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,R15,AM-DE-TOTE Tedarikçi kur farkı,0.02,oran,Model,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,S15,AM-DE-TOTE Ek aylık diğer,0,TRY,Model,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,T15,AM-DE-TOTE Ödeme gecikme gün,20,gün,FI05 FI21 FI22,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,U15,AM-DE-TOTE Rezerv payı,0.1,oran,FI22,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,V15,AM-DE-TOTE Ek rezerv günü,15,gün,FI22,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,W15,AM-DE-TOTE Transfer başı ücret TRY,0,TRY,FI02,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,X15,AM-DE-TOTE Ayda ücretli transfer,0,adet,Model,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,F16,AM-DE-OVER Ürün brüt,37.99,EUR,Model,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,G16,AM-DE-OVER Ücretli kargo,5.49,EUR,Model,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,H16,AM-DE-OVER İçkin satış KDV,0.19,oran,FI18 FI19,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,I16,AM-DE-OVER Dış alıcı vergisi,0,oran,FI30,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,J16,AM-DE-OVER İçkin satış KDV satıcı tahsil payı,0,oran,Model,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,K16,AM-DE-OVER İade oranı,0.08,oran,Model,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,L16,AM-DE-OVER İadede ücret kredisi,0.6,oran,FI30,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,M16,AM-DE-OVER İadesiz yeniden üretim,0.02,oran,Model,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,N16,AM-DE-OVER Ücretli reklam payı,0.25,oran,Model,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,O16,AM-DE-OVER Ücretli sipariş CAC,4.5,EUR,Model,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,P16,AM-DE-OVER Offsite Ads atıf payı,0,oran,Model,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,Q16,AM-DE-OVER Net ek sipariş gideri,0,EUR,Model,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,R16,AM-DE-OVER Tedarikçi kur farkı,0.02,oran,Model,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,S16,AM-DE-OVER Ek aylık diğer,0,TRY,Model,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,T16,AM-DE-OVER Ödeme gecikme gün,20,gün,FI05 FI21 FI22,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,U16,AM-DE-OVER Rezerv payı,0.1,oran,FI22,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,V16,AM-DE-OVER Ek rezerv günü,15,gün,FI22,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,W16,AM-DE-OVER Transfer başı ücret TRY,0,TRY,FI02,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,X16,AM-DE-OVER Ayda ücretli transfer,0,adet,Model,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,F17,AM-TR-TEE Ürün brüt,599,TRY,Model,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,G17,AM-TR-TEE Ücretli kargo,59,TRY,Model,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,H17,AM-TR-TEE İçkin satış KDV,0.1,oran,FI18 FI19,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,I17,AM-TR-TEE Dış alıcı vergisi,0,oran,FI30,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,J17,AM-TR-TEE İçkin satış KDV satıcı tahsil payı,1,oran,Model,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,K17,AM-TR-TEE İade oranı,0.08,oran,Model,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,L17,AM-TR-TEE İadede ücret kredisi,0.6,oran,FI30,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,M17,AM-TR-TEE İadesiz yeniden üretim,0.02,oran,Model,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,N17,AM-TR-TEE Ücretli reklam payı,0.25,oran,Model,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,O17,AM-TR-TEE Ücretli sipariş CAC,100,TRY,Model,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,P17,AM-TR-TEE Offsite Ads atıf payı,0,oran,Model,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,Q17,AM-TR-TEE Net ek sipariş gideri,0,TRY,Model,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,R17,AM-TR-TEE Tedarikçi kur farkı,0,oran,Model,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,S17,AM-TR-TEE Ek aylık diğer,0,TRY,Model,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,T17,AM-TR-TEE Ödeme gecikme gün,20,gün,FI05 FI21 FI22,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,U17,AM-TR-TEE Rezerv payı,0.1,oran,FI22,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,V17,AM-TR-TEE Ek rezerv günü,15,gün,FI22,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,W17,AM-TR-TEE Transfer başı ücret TRY,0,TRY,FI02,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,X17,AM-TR-TEE Ayda ücretli transfer,0,adet,Model,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,F18,AM-TR-TOTE Ürün brüt,429,TRY,Model,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,G18,AM-TR-TOTE Ücretli kargo,49,TRY,Model,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,H18,AM-TR-TOTE İçkin satış KDV,0.2,oran,FI18 FI19,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,I18,AM-TR-TOTE Dış alıcı vergisi,0,oran,FI30,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,J18,AM-TR-TOTE İçkin satış KDV satıcı tahsil payı,1,oran,Model,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,K18,AM-TR-TOTE İade oranı,0.04,oran,Model,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,L18,AM-TR-TOTE İadede ücret kredisi,0.6,oran,FI30,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,M18,AM-TR-TOTE İadesiz yeniden üretim,0.02,oran,Model,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,N18,AM-TR-TOTE Ücretli reklam payı,0.25,oran,Model,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,O18,AM-TR-TOTE Ücretli sipariş CAC,100,TRY,Model,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,P18,AM-TR-TOTE Offsite Ads atıf payı,0,oran,Model,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,Q18,AM-TR-TOTE Net ek sipariş gideri,0,TRY,Model,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,R18,AM-TR-TOTE Tedarikçi kur farkı,0,oran,Model,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,S18,AM-TR-TOTE Ek aylık diğer,0,TRY,Model,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,T18,AM-TR-TOTE Ödeme gecikme gün,20,gün,FI05 FI21 FI22,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,U18,AM-TR-TOTE Rezerv payı,0.1,oran,FI22,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,V18,AM-TR-TOTE Ek rezerv günü,15,gün,FI22,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,W18,AM-TR-TOTE Transfer başı ücret TRY,0,TRY,FI02,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,X18,AM-TR-TOTE Ayda ücretli transfer,0,adet,Model,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,F19,AM-TR-OVER Ürün brüt,769,TRY,Model,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,G19,AM-TR-OVER Ücretli kargo,69,TRY,Model,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,H19,AM-TR-OVER İçkin satış KDV,0.1,oran,FI18 FI19,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,I19,AM-TR-OVER Dış alıcı vergisi,0,oran,FI30,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,J19,AM-TR-OVER İçkin satış KDV satıcı tahsil payı,1,oran,Model,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,K19,AM-TR-OVER İade oranı,0.08,oran,Model,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,L19,AM-TR-OVER İadede ücret kredisi,0.6,oran,FI30,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,M19,AM-TR-OVER İadesiz yeniden üretim,0.02,oran,Model,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,N19,AM-TR-OVER Ücretli reklam payı,0.25,oran,Model,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,O19,AM-TR-OVER Ücretli sipariş CAC,100,TRY,Model,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,P19,AM-TR-OVER Offsite Ads atıf payı,0,oran,Model,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,Q19,AM-TR-OVER Net ek sipariş gideri,0,TRY,Model,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,R19,AM-TR-OVER Tedarikçi kur farkı,0,oran,Model,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,S19,AM-TR-OVER Ek aylık diğer,0,TRY,Model,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,T19,AM-TR-OVER Ödeme gecikme gün,20,gün,FI05 FI21 FI22,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,U19,AM-TR-OVER Rezerv payı,0.1,oran,FI22,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,V19,AM-TR-OVER Ek rezerv günü,15,gün,FI22,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,W19,AM-TR-OVER Transfer başı ücret TRY,0,TRY,FI02,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,X19,AM-TR-OVER Ayda ücretli transfer,0,adet,Model,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,F20,TY-TR-TEE Ürün brüt,599,TRY,Model,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,G20,TY-TR-TEE Ücretli kargo,59,TRY,Model,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,H20,TY-TR-TEE İçkin satış KDV,0.1,oran,FI18 FI19,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,I20,TY-TR-TEE Dış alıcı vergisi,0,oran,FI30,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,J20,TY-TR-TEE İçkin satış KDV satıcı tahsil payı,1,oran,Model,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,K20,TY-TR-TEE İade oranı,0.08,oran,Model,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,L20,TY-TR-TEE İadede ücret kredisi,0.6,oran,FI30,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,M20,TY-TR-TEE İadesiz yeniden üretim,0.02,oran,Model,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,N20,TY-TR-TEE Ücretli reklam payı,0.25,oran,Model,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,O20,TY-TR-TEE Ücretli sipariş CAC,100,TRY,Model,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,P20,TY-TR-TEE Offsite Ads atıf payı,0,oran,Model,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,Q20,TY-TR-TEE Net ek sipariş gideri,0,TRY,Model,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,R20,TY-TR-TEE Tedarikçi kur farkı,0,oran,Model,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,S20,TY-TR-TEE Ek aylık diğer,0,TRY,Model,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,T20,TY-TR-TEE Ödeme gecikme gün,35,gün,FI05 FI21 FI22,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,U20,TY-TR-TEE Rezerv payı,0.1,oran,FI22,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,V20,TY-TR-TEE Ek rezerv günü,15,gün,FI22,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,W20,TY-TR-TEE Transfer başı ücret TRY,0,TRY,FI02,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,X20,TY-TR-TEE Ayda ücretli transfer,0,adet,Model,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,F21,TY-TR-TOTE Ürün brüt,429,TRY,Model,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,G21,TY-TR-TOTE Ücretli kargo,49,TRY,Model,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,H21,TY-TR-TOTE İçkin satış KDV,0.2,oran,FI18 FI19,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,I21,TY-TR-TOTE Dış alıcı vergisi,0,oran,FI30,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,J21,TY-TR-TOTE İçkin satış KDV satıcı tahsil payı,1,oran,Model,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,K21,TY-TR-TOTE İade oranı,0.04,oran,Model,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,L21,TY-TR-TOTE İadede ücret kredisi,0.6,oran,FI30,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,M21,TY-TR-TOTE İadesiz yeniden üretim,0.02,oran,Model,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,N21,TY-TR-TOTE Ücretli reklam payı,0.25,oran,Model,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,O21,TY-TR-TOTE Ücretli sipariş CAC,100,TRY,Model,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,P21,TY-TR-TOTE Offsite Ads atıf payı,0,oran,Model,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,Q21,TY-TR-TOTE Net ek sipariş gideri,0,TRY,Model,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,R21,TY-TR-TOTE Tedarikçi kur farkı,0,oran,Model,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,S21,TY-TR-TOTE Ek aylık diğer,0,TRY,Model,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,T21,TY-TR-TOTE Ödeme gecikme gün,35,gün,FI05 FI21 FI22,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,U21,TY-TR-TOTE Rezerv payı,0.1,oran,FI22,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,V21,TY-TR-TOTE Ek rezerv günü,15,gün,FI22,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,W21,TY-TR-TOTE Transfer başı ücret TRY,0,TRY,FI02,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,X21,TY-TR-TOTE Ayda ücretli transfer,0,adet,Model,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,F22,TY-TR-OVER Ürün brüt,769,TRY,Model,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,G22,TY-TR-OVER Ücretli kargo,69,TRY,Model,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,H22,TY-TR-OVER İçkin satış KDV,0.1,oran,FI18 FI19,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,I22,TY-TR-OVER Dış alıcı vergisi,0,oran,FI30,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,J22,TY-TR-OVER İçkin satış KDV satıcı tahsil payı,1,oran,Model,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,K22,TY-TR-OVER İade oranı,0.08,oran,Model,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,L22,TY-TR-OVER İadede ücret kredisi,0.6,oran,FI30,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,M22,TY-TR-OVER İadesiz yeniden üretim,0.02,oran,Model,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,N22,TY-TR-OVER Ücretli reklam payı,0.25,oran,Model,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,O22,TY-TR-OVER Ücretli sipariş CAC,100,TRY,Model,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,P22,TY-TR-OVER Offsite Ads atıf payı,0,oran,Model,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,Q22,TY-TR-OVER Net ek sipariş gideri,0,TRY,Model,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,R22,TY-TR-OVER Tedarikçi kur farkı,0,oran,Model,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,S22,TY-TR-OVER Ek aylık diğer,0,TRY,Model,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,T22,TY-TR-OVER Ödeme gecikme gün,35,gün,FI05 FI21 FI22,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,U22,TY-TR-OVER Rezerv payı,0.1,oran,FI22,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,V22,TY-TR-OVER Ek rezerv günü,15,gün,FI22,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,W22,TY-TR-OVER Transfer başı ücret TRY,0,TRY,FI02,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,X22,TY-TR-OVER Ayda ücretli transfer,0,adet,Model,2026-12-02,Pilot varsayımı,"Üretim, kargo ve vergi teklifi gerekli; model girdileri satış veya teklif değildir."
+Pilotlar,F23,TR-EX-TEE Ürün brüt,28.99,USD,Model,2026-12-02,Pilot varsayımı,DDP maliyet teklifi yok. Eşik tablosu ve teklif girişi gereklidir.
+Pilotlar,G23,TR-EX-TEE Ücretli kargo,4.99,USD,Model,2026-12-02,Pilot varsayımı,DDP maliyet teklifi yok. Eşik tablosu ve teklif girişi gereklidir.
+Pilotlar,H23,TR-EX-TEE İçkin satış KDV,0,oran,FI18 FI19,2026-12-02,Pilot varsayımı,DDP maliyet teklifi yok. Eşik tablosu ve teklif girişi gereklidir.
+Pilotlar,I23,TR-EX-TEE Dış alıcı vergisi,0.07,oran,FI30,2026-12-02,Pilot varsayımı,DDP maliyet teklifi yok. Eşik tablosu ve teklif girişi gereklidir.
+Pilotlar,J23,TR-EX-TEE İçkin satış KDV satıcı tahsil payı,0,oran,Model,2026-12-02,Pilot varsayımı,DDP maliyet teklifi yok. Eşik tablosu ve teklif girişi gereklidir.
+Pilotlar,K23,TR-EX-TEE İade oranı,0.08,oran,Model,2026-12-02,Pilot varsayımı,DDP maliyet teklifi yok. Eşik tablosu ve teklif girişi gereklidir.
+Pilotlar,L23,TR-EX-TEE İadede ücret kredisi,0.6,oran,FI30,2026-12-02,Pilot varsayımı,DDP maliyet teklifi yok. Eşik tablosu ve teklif girişi gereklidir.
+Pilotlar,M23,TR-EX-TEE İadesiz yeniden üretim,0.02,oran,Model,2026-12-02,Pilot varsayımı,DDP maliyet teklifi yok. Eşik tablosu ve teklif girişi gereklidir.
+Pilotlar,N23,TR-EX-TEE Ücretli reklam payı,0.25,oran,Model,2026-12-02,Pilot varsayımı,DDP maliyet teklifi yok. Eşik tablosu ve teklif girişi gereklidir.
+Pilotlar,O23,TR-EX-TEE Ücretli sipariş CAC,5,USD,Model,2026-12-02,Pilot varsayımı,DDP maliyet teklifi yok. Eşik tablosu ve teklif girişi gereklidir.
+Pilotlar,P23,TR-EX-TEE Offsite Ads atıf payı,0,oran,Model,2026-12-02,Pilot varsayımı,DDP maliyet teklifi yok. Eşik tablosu ve teklif girişi gereklidir.
+Pilotlar,Q23,TR-EX-TEE Net ek sipariş gideri,0,USD,Model,2026-12-02,Pilot varsayımı,DDP maliyet teklifi yok. Eşik tablosu ve teklif girişi gereklidir.
+Pilotlar,R23,TR-EX-TEE Tedarikçi kur farkı,0.02,oran,Model,2026-12-02,Pilot varsayımı,DDP maliyet teklifi yok. Eşik tablosu ve teklif girişi gereklidir.
+Pilotlar,S23,TR-EX-TEE Ek aylık diğer,0,TRY,Model,2026-12-02,Pilot varsayımı,DDP maliyet teklifi yok. Eşik tablosu ve teklif girişi gereklidir.
+Pilotlar,T23,TR-EX-TEE Ödeme gecikme gün,28,gün,FI05 FI21 FI22,2026-12-02,Pilot varsayımı,DDP maliyet teklifi yok. Eşik tablosu ve teklif girişi gereklidir.
+Pilotlar,U23,TR-EX-TEE Rezerv payı,0.2,oran,FI22,2026-12-02,Pilot varsayımı,DDP maliyet teklifi yok. Eşik tablosu ve teklif girişi gereklidir.
+Pilotlar,V23,TR-EX-TEE Ek rezerv günü,30,gün,FI22,2026-12-02,Pilot varsayımı,DDP maliyet teklifi yok. Eşik tablosu ve teklif girişi gereklidir.
+Pilotlar,W23,TR-EX-TEE Transfer başı ücret TRY,42,TRY,FI02,2026-12-02,Pilot varsayımı,DDP maliyet teklifi yok. Eşik tablosu ve teklif girişi gereklidir.
+Pilotlar,X23,TR-EX-TEE Ayda ücretli transfer,0,adet,Model,2026-12-02,Pilot varsayımı,DDP maliyet teklifi yok. Eşik tablosu ve teklif girişi gereklidir.
+Pilotlar,F24,TR-EX-TOTE Ürün brüt,25.99,USD,Model,2026-12-02,Pilot varsayımı,DDP maliyet teklifi yok. Eşik tablosu ve teklif girişi gereklidir.
+Pilotlar,G24,TR-EX-TOTE Ücretli kargo,4.99,USD,Model,2026-12-02,Pilot varsayımı,DDP maliyet teklifi yok. Eşik tablosu ve teklif girişi gereklidir.
+Pilotlar,H24,TR-EX-TOTE İçkin satış KDV,0,oran,FI18 FI19,2026-12-02,Pilot varsayımı,DDP maliyet teklifi yok. Eşik tablosu ve teklif girişi gereklidir.
+Pilotlar,I24,TR-EX-TOTE Dış alıcı vergisi,0.07,oran,FI30,2026-12-02,Pilot varsayımı,DDP maliyet teklifi yok. Eşik tablosu ve teklif girişi gereklidir.
+Pilotlar,J24,TR-EX-TOTE İçkin satış KDV satıcı tahsil payı,0,oran,Model,2026-12-02,Pilot varsayımı,DDP maliyet teklifi yok. Eşik tablosu ve teklif girişi gereklidir.
+Pilotlar,K24,TR-EX-TOTE İade oranı,0.04,oran,Model,2026-12-02,Pilot varsayımı,DDP maliyet teklifi yok. Eşik tablosu ve teklif girişi gereklidir.
+Pilotlar,L24,TR-EX-TOTE İadede ücret kredisi,0.6,oran,FI30,2026-12-02,Pilot varsayımı,DDP maliyet teklifi yok. Eşik tablosu ve teklif girişi gereklidir.
+Pilotlar,M24,TR-EX-TOTE İadesiz yeniden üretim,0.02,oran,Model,2026-12-02,Pilot varsayımı,DDP maliyet teklifi yok. Eşik tablosu ve teklif girişi gereklidir.
+Pilotlar,N24,TR-EX-TOTE Ücretli reklam payı,0.25,oran,Model,2026-12-02,Pilot varsayımı,DDP maliyet teklifi yok. Eşik tablosu ve teklif girişi gereklidir.
+Pilotlar,O24,TR-EX-TOTE Ücretli sipariş CAC,5,USD,Model,2026-12-02,Pilot varsayımı,DDP maliyet teklifi yok. Eşik tablosu ve teklif girişi gereklidir.
+Pilotlar,P24,TR-EX-TOTE Offsite Ads atıf payı,0,oran,Model,2026-12-02,Pilot varsayımı,DDP maliyet teklifi yok. Eşik tablosu ve teklif girişi gereklidir.
+Pilotlar,Q24,TR-EX-TOTE Net ek sipariş gideri,0,USD,Model,2026-12-02,Pilot varsayımı,DDP maliyet teklifi yok. Eşik tablosu ve teklif girişi gereklidir.
+Pilotlar,R24,TR-EX-TOTE Tedarikçi kur farkı,0.02,oran,Model,2026-12-02,Pilot varsayımı,DDP maliyet teklifi yok. Eşik tablosu ve teklif girişi gereklidir.
+Pilotlar,S24,TR-EX-TOTE Ek aylık diğer,0,TRY,Model,2026-12-02,Pilot varsayımı,DDP maliyet teklifi yok. Eşik tablosu ve teklif girişi gereklidir.
+Pilotlar,T24,TR-EX-TOTE Ödeme gecikme gün,28,gün,FI05 FI21 FI22,2026-12-02,Pilot varsayımı,DDP maliyet teklifi yok. Eşik tablosu ve teklif girişi gereklidir.
+Pilotlar,U24,TR-EX-TOTE Rezerv payı,0.2,oran,FI22,2026-12-02,Pilot varsayımı,DDP maliyet teklifi yok. Eşik tablosu ve teklif girişi gereklidir.
+Pilotlar,V24,TR-EX-TOTE Ek rezerv günü,30,gün,FI22,2026-12-02,Pilot varsayımı,DDP maliyet teklifi yok. Eşik tablosu ve teklif girişi gereklidir.
+Pilotlar,W24,TR-EX-TOTE Transfer başı ücret TRY,42,TRY,FI02,2026-12-02,Pilot varsayımı,DDP maliyet teklifi yok. Eşik tablosu ve teklif girişi gereklidir.
+Pilotlar,X24,TR-EX-TOTE Ayda ücretli transfer,0,adet,Model,2026-12-02,Pilot varsayımı,DDP maliyet teklifi yok. Eşik tablosu ve teklif girişi gereklidir.
+Pilotlar,F25,TR-EX-OVER Ürün brüt,39.99,USD,Model,2026-12-02,Pilot varsayımı,DDP maliyet teklifi yok. Eşik tablosu ve teklif girişi gereklidir.
+Pilotlar,G25,TR-EX-OVER Ücretli kargo,5.99,USD,Model,2026-12-02,Pilot varsayımı,DDP maliyet teklifi yok. Eşik tablosu ve teklif girişi gereklidir.
+Pilotlar,H25,TR-EX-OVER İçkin satış KDV,0,oran,FI18 FI19,2026-12-02,Pilot varsayımı,DDP maliyet teklifi yok. Eşik tablosu ve teklif girişi gereklidir.
+Pilotlar,I25,TR-EX-OVER Dış alıcı vergisi,0.07,oran,FI30,2026-12-02,Pilot varsayımı,DDP maliyet teklifi yok. Eşik tablosu ve teklif girişi gereklidir.
+Pilotlar,J25,TR-EX-OVER İçkin satış KDV satıcı tahsil payı,0,oran,Model,2026-12-02,Pilot varsayımı,DDP maliyet teklifi yok. Eşik tablosu ve teklif girişi gereklidir.
+Pilotlar,K25,TR-EX-OVER İade oranı,0.08,oran,Model,2026-12-02,Pilot varsayımı,DDP maliyet teklifi yok. Eşik tablosu ve teklif girişi gereklidir.
+Pilotlar,L25,TR-EX-OVER İadede ücret kredisi,0.6,oran,FI30,2026-12-02,Pilot varsayımı,DDP maliyet teklifi yok. Eşik tablosu ve teklif girişi gereklidir.
+Pilotlar,M25,TR-EX-OVER İadesiz yeniden üretim,0.02,oran,Model,2026-12-02,Pilot varsayımı,DDP maliyet teklifi yok. Eşik tablosu ve teklif girişi gereklidir.
+Pilotlar,N25,TR-EX-OVER Ücretli reklam payı,0.25,oran,Model,2026-12-02,Pilot varsayımı,DDP maliyet teklifi yok. Eşik tablosu ve teklif girişi gereklidir.
+Pilotlar,O25,TR-EX-OVER Ücretli sipariş CAC,5,USD,Model,2026-12-02,Pilot varsayımı,DDP maliyet teklifi yok. Eşik tablosu ve teklif girişi gereklidir.
+Pilotlar,P25,TR-EX-OVER Offsite Ads atıf payı,0,oran,Model,2026-12-02,Pilot varsayımı,DDP maliyet teklifi yok. Eşik tablosu ve teklif girişi gereklidir.
+Pilotlar,Q25,TR-EX-OVER Net ek sipariş gideri,0,USD,Model,2026-12-02,Pilot varsayımı,DDP maliyet teklifi yok. Eşik tablosu ve teklif girişi gereklidir.
+Pilotlar,R25,TR-EX-OVER Tedarikçi kur farkı,0.02,oran,Model,2026-12-02,Pilot varsayımı,DDP maliyet teklifi yok. Eşik tablosu ve teklif girişi gereklidir.
+Pilotlar,S25,TR-EX-OVER Ek aylık diğer,0,TRY,Model,2026-12-02,Pilot varsayımı,DDP maliyet teklifi yok. Eşik tablosu ve teklif girişi gereklidir.
+Pilotlar,T25,TR-EX-OVER Ödeme gecikme gün,28,gün,FI05 FI21 FI22,2026-12-02,Pilot varsayımı,DDP maliyet teklifi yok. Eşik tablosu ve teklif girişi gereklidir.
+Pilotlar,U25,TR-EX-OVER Rezerv payı,0.2,oran,FI22,2026-12-02,Pilot varsayımı,DDP maliyet teklifi yok. Eşik tablosu ve teklif girişi gereklidir.
+Pilotlar,V25,TR-EX-OVER Ek rezerv günü,30,gün,FI22,2026-12-02,Pilot varsayımı,DDP maliyet teklifi yok. Eşik tablosu ve teklif girişi gereklidir.
+Pilotlar,W25,TR-EX-OVER Transfer başı ücret TRY,42,TRY,FI02,2026-12-02,Pilot varsayımı,DDP maliyet teklifi yok. Eşik tablosu ve teklif girişi gereklidir.
+Pilotlar,X25,TR-EX-OVER Ayda ücretli transfer,0,adet,Model,2026-12-02,Pilot varsayımı,DDP maliyet teklifi yok. Eşik tablosu ve teklif girişi gereklidir.
+Nakit,B5,Seçilen pilot,ET-US-TEE,pilot,Model,2026-12-02,Model seçimi,Tahsilat rejimi seçilen pilottan bağlanır.
+Nakit,B14,Nakit senaryosu,Beklenen,mod,Model,2026-12-02,Model seçimi,"Ücretsiz kargo/reklam, reklamsız veya ücretli kargo."
+Nakit,B17,Ay 1 sipariş,12,adet,Model,2026-12-02,Varsayım,"Nakit rampası, satış tahmini değildir."
+Nakit,B18,Ay 2 sipariş,25,adet,Model,2026-12-02,Varsayım,"Nakit rampası, satış tahmini değildir."
+Nakit,B19,Ay 3 sipariş,40,adet,Model,2026-12-02,Varsayım,"Nakit rampası, satış tahmini değildir."
+Nakit,B20,Ay 4 sipariş,40,adet,Model,2026-12-02,Varsayım,"Nakit rampası, satış tahmini değildir."
+Nakit,B21,Ay 5 sipariş,40,adet,Model,2026-12-02,Varsayım,"Nakit rampası, satış tahmini değildir."
+Nakit,B22,Ay 6 sipariş,40,adet,Model,2026-12-02,Varsayım,"Nakit rampası, satış tahmini değildir."
